@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "question": "Đây là đặc trưng nào của văn hóa: “Cùng một sự việc nhưng có thể được hiểu và đánh giá khác nhau bởi những người có nền văn hóa khác nhau”?",
+    "type": "single",
+    "options": [
+      "Văn hóa mang tính cộng đồng",
+      "Văn hóa có thể học hỏi",
+      "Văn hóa mang tính khách quan",
+      "Văn hóa mang tính chủ quan"
+    ],
+    "correct_answers": [3],
+    "explanations": []
+  },
+  {
+    "id": 2,
+    "question": "Văn hoá là tổng hoà những ............... cũng như các phương thức tạo ra chúng, kỹ năng sử dụng các giá trị đó vì sự tiến bộ của loài người và sự truyền thụ các giá trị đó từ thế hệ này sang thế hệ khác.",
+    "type": "single",
+    "options": [
+      "Tôn giáo và tín ngưỡng",
+      "Giá trị và thái độ",
+      "Giá trị vật chất và tinh thần",
+      "Phong tục và tập quán"
+    ],
+    "correct_answers": [2],
+    "explanations": []
+  },
+  {
+    "id": 3,
+    "question": "Văn hóa có các chức năng căn bản là:",
+    "type": "single",
+    "options": [
+      "Chức năng nhận thức, giáo dục, giải trí",
+      "Chức năng thẩm mỹ, nhận thức",
+      "Chức năng nhận thức, giáo dục, thẩm mỹ, giải trí",
+      "Chức năng giáo dục, thẩm mỹ, giải trí"
+    ],
+    "correct_answers": [2],
+    "explanations": []
+  },
+  {
+    "id": 4,
+    "question": "Cấp độ thứ ba của Văn hóa doanh nghiệp bao gồm: Những ... (những niềm tin, nhận thức, suy nghĩ và tình cảm có tính vô thức, mặc nhiên được công nhận trong doanh nghiệp)",
+    "type": "single",
+    "options": [
+      "Quy ước",
+      "Quan niệm chung",
+      "Nội quy",
+      "Quy trình"
+    ],
+    "correct_answers": [1],
+    "explanations": []
+  },
+  {
+    "id": 5,
+    "question": "Đạo đức kinh doanh trong quản trị nguồn nhân lực không liên quan đến những vấn đề nào?",
+    "type": "single",
+    "options": [
+      "Bắt buộc người lao động làm việc nguy hiểm không cho từ chối",
+      "Không trang bị đầy đủ an toàn lao động",
+      "Sử dụng lao động trí óc nhưng không đãi ngộ xứng đáng",
+      "Lạm dụng quảng cáo phóng đại và che giấu sự thật"
+    ],
+    "correct_answers": [3],
+    "explanations": []
+  },
+  {
+    "id": 6,
+    "question": "Khái niệm triết lý kinh doanh được phân loại theo:",
+    "type": "single",
+    "options": [
+      "Cách thức hình thành",
+      "Yếu tố cấu thành",
+      "Vai trò",
+      "Nội dung"
+    ],
+    "correct_answers": [0],
+    "explanations": []
+  },
+  {
+    "id": 7,
+    "question": "Triết lý kinh doanh 3P: Profit – Product – People có ý nghĩa là:",
+    "type": "single",
+    "options": [
+      "Bán sản phẩm để thu lợi nhuận",
+      "Bán sản phẩm khách hàng cần",
+      "Làm chủ công nghệ để định hướng khách hàng",
+      "Khách hàng là trung tâm"
+    ],
+    "correct_answers": [3],
+    "explanations": []
+  },
+  {
+    "id": 8,
+    "question": "Phát biểu nào sau đây không đúng về triết lý kinh doanh của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Triết lý doanh nghiệp ổn định và khó thay đổi",
+      "Triết lý kinh doanh dễ thay đổi theo môi trường",
+      "Triết lý kinh doanh là cốt lõi văn hóa doanh nghiệp",
+      "Triết lý kinh doanh định hướng quản lý chiến lược"
+    ],
+    "correct_answers": [1],
+    "explanations": []
+  },
+  {
+    "id": 9,
+    "question": "“Trở thành một đại học nghiên cứu hàng đầu khu vực...” là nội dung của:",
+    "type": "single",
+    "options": [
+      "Sứ mệnh",
+      "Tầm nhìn",
+      "Mục tiêu",
+      "Giá trị cốt lõi"
+    ],
+    "correct_answers": [1],
+    "explanations": []
+  },
+  {
+    "id": 10,
+    "question": "Hệ thống các giá trị xác định ....... của doanh nghiệp với các đối tượng liên quan.",
+    "type": "single",
+    "options": [
+      "Hành vi",
+      "Quy định",
+      "Thái độ",
+      "Nguyên tắc"
+    ],
+    "correct_answers": [3],
+    "explanations": []
+  },
+  {
+    "id": 11,
+    "question": "“Chất lượng và sáng tạo là người bạn đồng hành...” là triết lý kinh doanh của doanh nghiệp nào?",
+    "type": "single",
+    "options": [
+      "Vingroup",
+      "Viettel",
+      "TH true milk",
+      "Vinamilk"
+    ],
+    "correct_answers": [3],
+    "explanations": []
+  },
+  {
+    "id": 12,
+    "question": "Trong chiến lược chi phí thấp, yếu tố nào được ưu tiên nhiều nhất?",
+    "type": "single",
+    "options": [
+      "Nâng cao hiệu suất",
+      "Phát triển sản phẩm mới",
+      "Đổi mới công nghệ",
+      "Đa dạng hóa sản phẩm"
+    ],
+    "correct_answers": [0],
+    "explanations": []
+  },
+  {
+    "id": 13,
+    "question": "Điều kiện cơ bản cho sự ra đời của triết lý kinh doanh:",
+    "type": "single",
+    "options": [
+      "Cơ chế pháp luật, thời gian hoạt động, năng lực lãnh đạo",
+      "Cơ chế pháp luật, thời gian, ủng hộ khách hàng",
+      "Điều kiện kinh tế, chính trị, pháp luật, lãnh đạo, khách hàng",
+      "Điều kiện văn hóa, kinh tế, chính trị, xã hội, lãnh đạo, khách hàng"
+    ],
+    "correct_answers": [3],
+    "explanations": []
+  },
+  {
+    "id": 14,
+    "question": "“Động lực chính cho phát triển bền vững là đổi mới sáng tạo...” thuộc cặp giá trị cốt lõi nào?",
+    "type": "single",
+    "options": [
+      "Chất lượng – hiệu quả",
+      "Tận tụy cống hiến",
+      "Tài năng cá nhân – trí tuệ tập thể",
+      "Kế thừa – Sáng tạo"
+    ],
+    "correct_answers": [3],
+    "explanations": []
+  },
+  {
+    "id": 15,
+    "question": "Các nguyên tắc và chuẩn mực của đạo đức kinh doanh không bao gồm:",
+    "type": "single",
+    "options": [
+      "Tính trung thực",
+      "Tôn trọng con người",
+      "Bí mật trung thành với trách nhiệm đặc biệt",
+      "Lợi nhuận của doanh nghiệp"
+    ],
+    "correct_answers": [3],
+    "explanations": []
+  },
+  {
+    "id": 16,
+    "question": "Theo Liên hợp quốc, người tiêu dùng có bao nhiêu quyền?",
+    "type": "single",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "8"
+    ],
+    "correct_answers": [3],
+    "explanations": []
+  },
+  {
+    "id": 17,
+    "question": "Các trách nhiệm xã hội của doanh nghiệp bao gồm:",
+    "type": "single",
+    "options": [
+      "Kinh tế, pháp lý, đạo đức, nhân văn",
+      "Lợi nhuận, pháp lý, đạo đức, nhân văn",
+      "Chính trị, xã hội, đạo đức, nhân văn",
+      "Kinh tế, chính trị, xã hội, đạo đức"
+    ],
+    "correct_answers": [0],
+    "explanations": []
+  },
+  {
+    "id": 18,
+    "question": "Việc một thành viên công bố thông tin về hành vi bất hợp pháp của tổ chức gọi là:",
+    "type": "single",
+    "options": [
+      "Tiết lộ bí mật kinh doanh",
+      "Cáo giác",
+      "Phá hoại",
+      "Lạm dụng công"
+    ],
+    "correct_answers": [1],
+    "explanations": []
+  },
+  {
+    "id": 19,
+    "question": "Theo Trompenaars, doanh nghiệp đề cao thứ bậc và vai trò thuộc mô hình văn hóa:",
+    "type": "single",
+    "options": [
+      "Gia đình",
+      "Tháp Eiffel",
+      "Tên lửa dẫn đường",
+      "Lò ấp trứng"
+    ],
+    "correct_answers": [1],
+    "explanations": []
+  },
+  {
+    "id": 20,
+    "question": "Bước cuối cùng trong hành trình khởi nghiệp là:",
+    "type": "single",
+    "options": [
+      "M&A",
+      "Mở rộng sản phẩm",
+      "Phát hành cổ phiếu IPO",
+      "Thương mại hóa toàn phần"
+    ],
+    "correct_answers": [3],
+    "explanations": []
+  }
+]
