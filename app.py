@@ -317,14 +317,14 @@ with st.sidebar:
                style="padding:10px;background:#2563eb;color:white;
                       border-radius:8px;text-decoration:none;
                       text-align:center;font-weight:600;">
-               ⬆ Lên đầu trang
+                Lên đầu trang
             </a>
 
             <a href="#bottom"
                style="padding:10px;background:#6b7280;color:white;
                       border-radius:8px;text-decoration:none;
                       text-align:center;font-weight:600;">
-               ⬇ Xuống cuối trang
+                Xuống cuối trang
             </a>
         </div>
         """,
