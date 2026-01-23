@@ -156,6 +156,51 @@ st.markdown("""
         border-radius: 8px;
         font-weight: 600;
     }
+    /* ================= MOBILE FIRST ================= */
+    @media (max-width: 768px) {
+    
+        html, body, [class*="css"] {
+            font-size: 15px;
+        }
+    
+        .question-card {
+            padding: 16px;
+            margin-bottom: 18px;
+            border-left-width: 4px;
+        }
+    
+        .question-header {
+            font-size: 18px;
+        }
+    
+        .question-content {
+            font-size: 16px;
+        }
+    
+        /* ẨN NAV BÊN PHẢI TRÊN MOBILE */
+        .desktop-nav {
+            display: none !important;
+        }
+    
+        /* NAV TRONG EXPANDER */
+        .mobile-nav {
+            display: block;
+            margin-bottom: 16px;
+        }
+    
+        .nav-grid {
+            grid-template-columns: repeat(4, 1fr);
+            max-height: none;
+        }
+    }
+    
+    /* ================= DESKTOP ================= */
+    @media (min-width: 769px) {
+        .mobile-nav {
+            display: none;
+        }
+    }
+
 
 </style>
 """, unsafe_allow_html=True)
@@ -230,13 +275,7 @@ def is_answered(i, q):
         st.session_state.get(f"q_{i}_opt_{j}", False)
         for j in range(len(q["options"]))
     )
-
-
-# ----------------- LAYOUT CHÍNH -----------------
-col_main, col_side = st.columns([3, 1])
-
-# ================= PANEL BÊN PHẢI (NAV) =================
-with col_side:
+def render_nav():
     nav_html = ['<div class="nav-container">']
     nav_html.append('<div class="nav-title">Danh sách câu hỏi</div>')
     nav_html.append('<div class="nav-grid">')
@@ -251,19 +290,42 @@ with col_side:
         )
 
     nav_html.append('</div></div>')
-    st.markdown("".join(nav_html), unsafe_allow_html=True)
+    return "".join(nav_html)
 
-    # Hiển thị điểm số nhỏ gọn bên dưới panel
+
+# ----------------- LAYOUT CHÍNH -----------------
+st.markdown('<div class="mobile-nav">', unsafe_allow_html=True)
+with st.expander("📌 Danh sách câu hỏi", expanded=False):
+    st.markdown(render_nav(), unsafe_allow_html=True)
+st.markdown('</div>', unsafe_allow_html=True)
+
+
+col_main, col_side = st.columns([3, 1])
+
+# ================= PANEL BÊN PHẢI (NAV) =================
+with col_side:
+    st.markdown(
+        f'<div class="desktop-nav">{render_nav()}</div>',
+        unsafe_allow_html=True
+    )
+
     if "last_result" in st.session_state:
         res = st.session_state.last_result
         st.markdown(
             f"""
-            <div style="margin-top: 20px; padding: 15px; background: white; border-radius: 12px; border: 1px solid #e2e8f0; text-align: center;">
+            <div style="margin-top: 20px; padding: 15px; background: white;
+                        border-radius: 12px; border: 1px solid #e2e8f0;
+                        text-align: center;">
                 <div style="color: #64748b; font-size: 14px;">KẾT QUẢ</div>
-                <div style="font-size: 28px; font-weight: 800; color: #1e3a8a;">{res['total']:.2f} / {len(questions)}</div>
+                <div style="font-size: 28px; font-weight: 800; color: #1e3a8a;">
+                    {res['total']:.2f} / {len(questions)}
+                </div>
             </div>
-            """, unsafe_allow_html=True
+            """,
+            unsafe_allow_html=True
         )
+
+
 # ================= MAIN CONTENT (CÂU HỎI) =================
 with col_main:
     for display_idx, real_idx in enumerate(st.session_state.question_order):
