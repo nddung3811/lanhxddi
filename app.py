@@ -218,6 +218,7 @@ st.markdown("""
     input[type="checkbox"] {
         accent-color: #2563eb;
     }
+    
 
 
 </style>
