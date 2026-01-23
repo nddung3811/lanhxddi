@@ -201,10 +201,10 @@ st.markdown("""
         }
     }
     /* ====== ẨN EXPANDER TRÊN DESKTOP ====== */
-@media (min-width: 769px) {
-    div[data-testid="stExpander"] {
-        display: none !important;
-    }
+    @media (min-width: 769px) {
+        div[data-testid="stExpander"] {
+            display: none !important;
+        }
 }
 
 
