@@ -103,7 +103,7 @@ st.markdown("""
         grid-template-columns: repeat(5, 1fr);
         gap: 10px;
     
-        max-height: 70vh;   /* ← QUAN TRỌNG */
+        max-height: 420px;   /* ← QUAN TRỌNG */
         overflow-y: auto;   /* ← QUAN TRỌNG */
     }
 
