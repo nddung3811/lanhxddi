@@ -3,9 +3,6 @@ import streamlit as st
 from grading import grade_exam
 from utils import load_exam_list, load_exam, clear_answers
 
-# ==============================================================================
-# 1. CẤU HÌNH & CSS (GIAO DIỆN MỚI)
-# ==============================================================================
 st.set_page_config(page_title="Thi Trắc Nghiệm", layout="wide")
 
 st.markdown("""
@@ -109,7 +106,6 @@ st.markdown("""
         max-height: 70vh;   /* ← QUAN TRỌNG */
         overflow-y: auto;   /* ← QUAN TRỌNG */
     }
-
 
     .nav-item {
         display: flex;
