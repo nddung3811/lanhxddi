@@ -1,0 +1,527 @@
+[
+  {
+    "id": 1,
+    "question": "Theo quan điểm của Trompenaars, nếu một doanh nghiệp đề cao thứ bậc và phân chia lao động theo vai trò và chức năng, doanh nghiệp đó có văn hóa theo mô hình",
+    "type": "single",
+    "options": [
+      "Gia đình",
+      "Lò ấp trứng",
+      "Tên lửa định hướng",
+      "Tháp Eiffel"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Khi bước vào tất cả các điểm giao dịch của ngân hàng BIDV, chúng ta đều thấy các nhân viên mặc đồng phục và có cách giao tiếp thân thiện, làm việc chuyên nghiệp trong những tòa nhà được trang trí gần như giống nhau. Những biểu hiện như vậy thuộc cấp độ nào trong văn hoá doanh nghiệp của BIDV?",
+    "type": "single",
+    "options": [
+      "Cấp độ thứ nhất",
+      "Cấp độ thứ hai",
+      "Cả 3 cấp độ trên",
+      "Cấp độ thứ ba"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Các hình thức văn hóa doanh nghiệp được Trompenaars phân loại theo cơ cấu và định hướng về con người và nhiệm vụ bao gồm?",
+    "type": "single",
+    "options": [
+      "Mô hình tháp EIFFEL, mô hình lò ấp trứng, mô hình đồng đội, mô hình tên lửa dẫn đường",
+      "Mô hình lò ấp trứng, mô hình tên lửa dẫn đường, mô hình gia đình, mô hình đồng đội",
+      "Mô hình lò ấp trứng, mô hình đồng đội, mô hình quyền hạn, mô hình tên lửa dẫn đường",
+      "Mô hình tháp EIFFEL, mô hình lò ấp trứng, mô hình tên lửa dẫn đường, mô hình gia đình"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Bước đầu tiên trong các bước xây dựng văn hóa doanh nghiệp theo nghiên cứu của Julie Heifetz & Richard Hagberg.",
+    "type": "single",
+    "options": [
+      "Xác định tầm nhìn mà doanh nghiệp sẽ vươn tới.",
+      "Đánh giá văn hóa hiện tại, xác định những yếu tố văn hóa nào cần thay đổi và kết hợp với chiến lược phát triển.",
+      "Xác định đâu là giá trị cốt lõi làm cơ sở cho thành công.",
+      "Tìm hiểu môi trường và các yếu tố ảnh hưởng đến chiến lược doanh nghiệp trong tương lai."
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Theo quan điểm của Trompenaars, nếu một doanh nghiệp đề cao sự sáng tạo và hoàn thiện cá nhân, doanh nghiệp đó có văn hóa theo mô hình",
+    "type": "single",
+    "options": [
+      "Lò ấp trứng",
+      "Tháp Eiffel",
+      "Gia đình",
+      "Tên lửa định hướng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Một loại mô hình văn hóa doanh nghiệp.",
+    "type": "single",
+    "options": [
+      "Mô hình tháp Eiffel",
+      "Mô hình lò hấp trứng",
+      "Mô hình vệ tinh soi đường",
+      "Mô hình kinh tế gia đình"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Mô hình văn hóa doanh nghiệp thường được áp dụng cho các công ty phần mềm và quảng cáo.",
+    "type": "single",
+    "options": [
+      "Mô hình văn hóa gia đình",
+      "Mô hình tháp Eiffel",
+      "Mô hình tên lửa dẫn đường",
+      "Mô hình lò ấp trứng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Văn hóa doanh nghiệp tạo nên ...... chung cho toàn doanh nghiệp.",
+    "type": "single",
+    "options": [
+      "lực kéo",
+      "lực hấp dẫn",
+      "lực ma sát",
+      "lực hướng tâm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Cách thức thay đổi văn hoá doanh nghiệp.",
+    "type": "single",
+    "options": [
+      "Thay đổi nhỏ ở mức độ tổng thể và chi tiết",
+      "Cả ba đáp án trên",
+      "Thay đổi tự giác",
+      "Tạo ra thay đổi nhờ nhân rộng điển hình"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 10,
+    "question": ".........đưa ra khái niệm văn hóa doanh nghiệp với nội dung “Văn hóa công ty là tổng hợp những quan niệm chung mà các thành viên trong công ty học được trong quá trình giải quyết các vấn đề nội bộ và xử lý các vấn đề với môi trường xung quanh”.",
+    "type": "single",
+    "options": [
+      "Trần Ngọc Thêm",
+      "Nguyễn Văn Huyên",
+      "ILO",
+      "Edgar Schein"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Nếu văn hóa doanh nghiệp bị chi phối bỏi văn hóa của người lãnh đạo, doanh nghiệp đó có mô hình văn hóa",
+    "type": "single",
+    "options": [
+      "Không có mô hình nào",
+      "Mô hình văn hóa quyền hạn",
+      "Mô hình văn hóa sáng tạo",
+      "Mô hình văn hóa đồng đội"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Sự hình thành và phát triển văn hóa doanh nghiệp thường trải qua giai đoạn",
+    "type": "single",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Có bao nhiêu loại văn hóa doanh nghiệp theo cách phân loại của Trompenaar?",
+    "type": "single",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Doanh nghiệp có văn hóa mạnh sẽ:",
+    "type": "single",
+    "options": [
+      "Cả A, B, C đều đúng",
+      "Giúp lãnh đạo dễ dàng hơn trong việc quản lý doanh nghiệp",
+      "Tạo ra niềm tự hào cho nhân viên về doanh nghiệp, từ đó mọi người luôn sống phấn đâu hết mình vì mục tiêu chung",
+      "Giúp cho nhân viên thỏa mái và chủ động hơn trong việc định hướng cách nghĩ và cách làm việc"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Phương án nào dưới đây không phải là mô hình văn hoá doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Mô hình văn hoá nguyên tắc",
+      "Mô hình văn hoá chi tiết",
+      "Mô hình văn hoá quyền hạn",
+      "Mô hình văn hoá đồng đội"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Dạng thức văn hóa nào dưới đây không thuộc các văn hóa doanh nghiệp được phân chia theo nguyên tắc phân cấp quyền lực?",
+    "type": "single",
+    "options": [
+      "Văn hóa nguyên tắc",
+      "Văn hóa gia đinh",
+      "Văn hóa quyền hạn",
+      "Văn hóa đồng đội"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Hành động nào sau đây có thể khiến cho doanh nghiệp có văn hóa yếu kém?",
+    "type": "single",
+    "options": [
+      "Luôn tạo áp lực cho nhân viên và sa thải nhân viên một cách tùy tiên",
+      "Giải quyết việc làm một cách chủ động, nhân viên thoải mái làm việc trong khuôn khổ nội quy của công ty",
+      "Yêu cầu tất cả thành viên trong công ty chấp hành nội quy, quy định của công ty, doanh nghiệp",
+      "Tạo môi trường cạnh tranh lành mạnh cho nhân viên tích cực tham gia công việc"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Theo quan điểm của Trompenaars, nếu một doanh nghiệp đề cao yếu tố bình đẳng với các nhóm làm việc nhằm đạt được mục tiêu, doanh nghiệp đó có văn hóa theo mô hình",
+    "type": "single",
+    "options": [
+      "Tháp Eiffel",
+      "Tên lửa định hướng",
+      "Gia đình",
+      "Lò ấp trứng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 19,
+    "question": "“Ít quan tâm đến năng suất, hiệu quả mà ưu tiên cho bầu không khí của tổ chức là nhược điểm của mô hình văn hóa doanh nghiệp nào?",
+    "type": "single",
+    "options": [
+      "Mô hình tên lửa dẫn đường",
+      "Mô hình lò ấp trứng",
+      "Mô hình tháp Eiffel",
+      "Mô hình văn hóa gia đình"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 20,
+    "question": ".........đưa ra khái niệm văn hóa doanh nghiệp với nội dung “Văn hóa doanh nghiệp là sự trộn lẫn đặc biệt các giá trị, các tiêu chuẩn, thói quen và truyền thống, những thái độ ứng xử và lễ nghi mà toàn bộ chúng là duy nhất đối với một tổ chức đã biết”.",
+    "type": "single",
+    "options": [
+      "Tổ chức lao động quốc tế - ILO",
+      "Georges de Saite Marie",
+      "E. Heriot",
+      "Edgar Schein"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Các doanh nghiệp có nền văn hóa mạnh sẽ tạo nên phong cách và ...... của doanh nghiệp.",
+    "type": "single",
+    "options": [
+      "tên",
+      "lợi nhuận",
+      "logo",
+      "bản sắc"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Ngày Văn hóa doanh nghiệp Việt Nam là ngày bao nhiêu?",
+    "type": "single",
+    "options": [
+      "11/11",
+      "12/11",
+      "13/11",
+      "10/11"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 23,
+    "question": ".........đưa ra khái niệm văn hóa doanh nghiệp với nội dung “Văn hóa doanh nghiệp là tổng hợp các giá trị, các biểu tượng, huyền thoại, nghi thức, các điều cấm kỵ, các quan điểm triết học, đạo đức tạo thành nền móng sâu xa của doanh nghiệp”.",
+    "type": "single",
+    "options": [
+      "Trần Quốc Vượng",
+      "Trần Ngọc Thêm",
+      "Edgar Schein",
+      "Georges de Saite Marie"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Theo quan điểm của Edgar Schein, cách bài trí, biểu tượng, khẩu hiệu, lễ hội thuộc về cấp độ ... trong văn hóa doanh nghiệp",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Theo quan điểm của Edgar Schein, những niềm tin, nhận thức, suy nghĩ, tình cảm mang tính vô thức, mặc nhiên được công nhận thuộc về cấp độ ... trong văn hóa doanh nghiệp.",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Theo quan điểm của Edgar Schein, các chiến lược, mục tiêu, triết lý kinh doanh cũng như các quy định, nguyên tắc hoạt động tuộc về cấp độ ... trong văn hóa doanh nghiệp",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Sứ mệnh “Vì một tương lai tốt đẹp hơn cho người Việt” của tập đoàn Vingroup thể hiện cấp độ ... trong văn hóa doanh nghiệp này.",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhân",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Cốt lõi của văn hóa FPT là niềm vui và tình cảm. Nhận định này cho thấy cấp độ ... trong văn hóa doanh nghiệp của tập đoàn này.",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Sự chuyển đổi chiến lược kinh doanh từ ngành nghề cốt lõi là bất động sản sang công nghệ cho thấy thay đổi trong cấp độ ... trong văn hóa doanh nghiệp của Vingroup",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Nếu văn hóa doanh nghiệp đề cao sự sáng tạo với cơ chế hoạt động tự do, doanh nghiệp đó có mô hình văn hóa",
+    "type": "single",
+    "options": [
+      "Mô hình văn hóa quyền hạn",
+      "Mô hình văn hóa đồng đội",
+      "Mô hình văn hóa sáng tạo",
+      "Không có mô hình nào"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Nếu văn hóa doanh nghiệp đề cao sự hỗ trợ và hợp tác trong quá trình làm việc, doanh nghiệp đó có mô hình văn hóa",
+    "type": "single",
+    "options": [
+      "Mô hình văn hóa quyền hạn",
+      "Mô hình văn hóa đồng đôi",
+      "Mô hình văn hóa sáng tạo",
+      "Không có mô hình nào"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 32,
+    "question": ".... là một hệ thống các giá trị, quan điểm, niềm tin, nguyên tắc, chuẩn mực, v.v. chi phối mọi hoạt động của doanh nghiệp, tạo nên bản sắc riêng.",
+    "type": "single",
+    "options": [
+      "Văn hóa",
+      "Văn hóa doanh nhân",
+      "Văn hóa kinh doanh",
+      "Văn hóa doanh nghiệp"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Văn hóa doanh nghiệp có tác động .... đến hoạt động của tổ chức",
+    "type": "single",
+    "options": [
+      "Tích cực",
+      "Tiêu cực",
+      "Tích cực hoặc tiêu cực",
+      "Tích cực và tiêu cực"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Theo quan điểm của Trompenaars, nếu một doanh nghiệp đề cao thứ bậc với nhiều quyền hạn của người lãnh đạo và yếu tố cá nhân, doanh nghiệp đó có văn hóa theo mô hình",
+    "type": "single",
+    "options": [
+      "Lò ấp trứng",
+      "Tên lửa định hướng",
+      "Gia đình",
+      "Tháp Eiffel"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Theo quan điểm của Trompenaars, nếu một doanh nghiệp đề cao thứ bậc và phân chia lao động theo vai trò và chức năng, doanh nghiệp đó có văn hóa theo mô hình",
+    "type": "single",
+    "options": [
+      "Lò ấp trứng",
+      "Tên lửa định hướng",
+      "Gia đình",
+      "Tháp Eiffel"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  }
+]

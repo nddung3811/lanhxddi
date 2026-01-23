@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "question": "Tinh thần khởi nghiệp (entrepreneurship) là sự theo đuổi các...trong điều kiện nguồn lực bị giới hạn",
+    "type": "single",
+    "options": [
+      "đam mê",
+      "cơ hôi",
+      "kế hoạch",
+      "phương án"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Tinh thần khởi nghiệp (entrepreneurship) là sự theo đuổi các cơ hội trong điều kiện nguồn lực",
+    "type": "single",
+    "options": [
+      "bị giới han",
+      "được các nhà đầu tư bỏ ra",
+      "được Nhà nước đầu tư",
+      "không bị giới hạn"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Startup có thể hiểu là:",
+    "type": "single",
+    "options": [
+      "Một công ty nhỏ, có tuổi đời vài ba năm.",
+      "Một hình thức khởi nghiệp gắn với công nghệ, đổi mới, sáng tạo",
+      "Một tổ chức được thiết kế nhằm cung cấp sản phẩm và dịch vụ trong những điều kiện chưa chắc chắn.",
+      "Tất cả các phương án A, B, C"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Các cơ hội khởi nghiệp có thể đến từ",
+    "type": "single",
+    "options": [
+      "Nhu cầu của thị trường",
+      "Sự phát triển công nghệ",
+      "Các ý tưởng ngẫu hứng của người khởi nghiệp",
+      "Cả phương án A và B"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Nguồn lực cần thiết cho hoạt động khởi nghiệp là:",
+    "type": "single",
+    "options": [
+      "Tiền và các khoản đầu tư tài chính",
+      "Nhân lực, tài chính",
+      "Nhân lực, tài chính, các nguồn lực vật chất và cơ chế chính sách hỗ trợ của Nhà nước.",
+      "Nhân lực, tài chính và các nguồn lực vật chất."
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Người khởi nghiệp có vai trò quyết định trong việc phát hiện và tận dụng các cơ hội, ... và mang lại những giá trị/ sáng tạo mới",
+    "type": "single",
+    "options": [
+      "hỏi ý kiến các chuyên gia",
+      "tao lập hoạt động kinh doanh",
+      "tìm kiếm nguồn đầu tư.",
+      "xin phép các cơ quan có thẩm quyền"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Hành trình khởi nghiệp có thể hiểu là",
+    "type": "single",
+    "options": [
+      "Quá trình gọi vốn đầu tư",
+      "Con đường từ ý tưởng đến sản phẩm hoàn thiên",
+      "Quá trình xây dựng phương án kinh doanh",
+      "Con đường từ phòng thí nghiệm ra thị trường"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Ý tưởng kinh doanh thường đến từ:",
+    "type": "single",
+    "options": [
+      "Đáp ứng nhu cầu của cá nhân người khỏi nghiệp hoặc người khác",
+      "Những sở thích, kinh nghiệm của người khởi nghiệp",
+      "Những thử thách, khó khăn mà người khởi nghiệp cần phải vượt qua",
+      "Tất cả các phương án A, B, C"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Việc thương mại hóa ban đầu trong hành trình khởi nghiệp cần phải đề cập đến các yếu tố",
+    "type": "single",
+    "options": [
+      "Ai là khách hàng và thị trường mục tiêu",
+      "Thời điểm, địa điểm đưa sản phẩm ra thị trường",
+      "Chiến lược đưa sản phẩm ra thị trường",
+      "Tất cả các phương án A B,C"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Tính sáng tạo của một dự án khởi nghiệp thường gắn với đặc điểm",
+    "type": "single",
+    "options": [
+      "Mới",
+      "Hữu ích",
+      "Phù hợp",
+      "Tất cả các phương án A, B, C"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  }
+]
