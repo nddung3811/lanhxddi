@@ -195,6 +195,7 @@ if selected_exam != st.session_state.current_exam:
     clear_answers()
 
 questions = st.session_state.get("questions")
+st.write("DEBUG TOTAL QUESTIONS:", len(questions))
 if not questions:
     st.stop()
 
