@@ -1,0 +1,1522 @@
+[
+  {
+    "id": 1,
+    "question": "Để đánh giá văn hóa doanh nhân của một doanh nhân nào đó, người ta thường dựa vào___ tiêu chuẩn để phân tích",
+    "type": "single",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Theo quan điểm của Trompenaars, nếu một doanh nghiệp đề cao yếu tố bình đẳng với các nhóm làm việc nhằm đạt được mục tiêu, doanh nghiệp đó có văn hóa theo mô hình ___.",
+    "type": "single",
+    "options": [
+      "Lò ấp trứng",
+      "Tên lửa định hướng",
+      "Gia đình",
+      "Tháp Eiffel"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Nguồn lực cần thiết cho hoạt động khởi nghiệp là:",
+    "type": "single",
+    "options": [
+      "Tiền và các khoản đầu tư tài chính",
+      "Nhân lực, tài chính",
+      "Nhân lực, tài chính, các nguồn lực vật chất và cơ chế chính sách hỗ trợ của Nhà nước.",
+      "Nhân lực, tài chính và các nguồn lực vật chất."
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Đâu không phải là các yếu tố cơ bản khi xây dựng sứ mệnh",
+    "type": "single",
+    "options": [
+      "Hệ thống các giá trị",
+      "Lịch sử",
+      "Những năng lực đặc biệt",
+      "Môi trường của doanh nghiệp"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Khái niệm “cái gì còn lại khi tất cả những thứ đã mất đi, cái đó là văn hóa là của ai:",
+    "type": "single",
+    "options": [
+      "E. Heriot",
+      "E. Herior",
+      "E. Horiet",
+      "E. Hero"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Nếu văn hóa doanh nghiệp bị chi phối bởi văn hóa của người lãnh đạo, doanh nghiệp đó có mô hình văn hóa",
+    "type": "single",
+    "options": [
+      "Mô hình văn hóa quyền hạn",
+      "Mô hình văn hóa đồng đội",
+      "Mô hình văn hóa sáng tạo",
+      "Không có mô hình nào"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Một số sản phẩm trên bao gói ghi “mới” hoặc “cải tiến nhưng thực tế sản phẩm không hề có tính chất này hoặc hình dáng bao bì, hình ảnh quá hấp dẫn gây hiểu lầm đáng kể cho người tiêu dùng. Điều này được coi là vi phạm trong đạo đức marketing về:",
+    "type": "single",
+    "options": [
+      "Quảng cáo có hình thức khó coi, phi thị hiếu.",
+      "Bao bì và dán nhãn lừa gạt",
+      "Bán hàng lừa gạt",
+      "Bán hàng dưới chiêu bài nghiên cứu thị trường"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Mô hình xây dựng văn hóa doanh nghiệp mang đặc điểm nhấn mạnh nhiệm vụ và thứ bậc.",
+    "type": "single",
+    "options": [
+      "Mô hình văn hóa gia đình",
+      "Mô hình tháp Eiffel",
+      "Mô hình tên lửa được định hướng",
+      "Mô hình lò ấp trứng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Để bảo vệ người tiêu dùng, Liên hợp quốc đã có bản hướng dẫn gửi Chính phủ các nước thành viên. Hãy cho biết người tiêu dùng có bao nhiêu quyền?",
+    "type": "single",
+    "options": [
+      "06",
+      "9",
+      "8",
+      "7"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 10,
+    "question": "............là phương châm hành động, là hệ giá trị và mục tiêu của Doanh nghiệp chỉ dẫn cho hoạt động kinh doanh",
+    "type": "single",
+    "options": [
+      "Văn hoá",
+      "Triết lý kinh doanh",
+      "Tầm nhìn",
+      "Sứ mệnh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 11,
+    "question": "“Triết lý kinh doanh là những tư tưởng chỉ đạo, định hướng, dẫn dắt hoạt động kinh doanh . Đây là khái niệm triết lý kinh doanh theo:",
+    "type": "single",
+    "options": [
+      "Cách thức hình thành",
+      "Yếu tố cấu thành",
+      "Vai trò",
+      "Nội dung"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Các nguyên tắc và chuẩn mực của đạo đức kinh doanh không bao gồm",
+    "type": "single",
+    "options": [
+      "Tính trung thực",
+      "Tôn trọng con người",
+      "Bí mật trung thành với các trách nhiệm đặc biệt",
+      "Lợi nhuận của Doanh nghiệp"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 13,
+    "question": "..... của daonh nghiệp xác định thái độ của doanh nghiệp với những đối tượng hữu quan như: người sở hữu, những nhà quản trị, đội nghũ những người lao động, khách hàng và các đối tượng khác có liên quan đến hoạt động của doanh nghiệp.",
+    "type": "single",
+    "options": [
+      "Hệ thống các giá trị",
+      "Mục tiêu",
+      "Chiến lược",
+      "Sứ mệnh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Đâu không phải là đặc trưng của văn hóa",
+    "type": "single",
+    "options": [
+      "Tính Tập Quán",
+      "Tính Cổ Truyền",
+      "Tính Khách Quan",
+      "Tính kế thừa"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Đây là đặc trưng nào của văn hóa: “Cùng một sự việc nhưng có thể được hiểu và đánh giá khác nhau bởi những người có nền văn hóa khác nhau\"",
+    "type": "single",
+    "options": [
+      "VH mang tính cộng đồng",
+      "Văn hóa có thể học hỏi",
+      "VH mang tính khách quan",
+      "VH mang tính chủ quan"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Theo quan điểm của Edgar Schein, các chiến lược, mục tiêu, triết lý kinh doanh cũng như các quy đinh, nguyên tắc hoạt động thuộc về cấp độ___ trong vănhóa doanh nghiệp",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Hành trình khởi nghiệp có thể hiểu là",
+    "type": "single",
+    "options": [
+      "Quá trình gọi vốn đầu tư",
+      "Con đường từ ý tưởng đến sản phẩm hoàn thiện",
+      "Quá trình xây dựng phương án kinh doanh",
+      "Con đường từ phòng thí nghiệm ra thị trường"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Triết lý kinh doanh là những ..... mà doanh nghiệp, doanh nhân và các chủ thể kinh doanh theo đuổi trong quá trình hoạt động của doanh nghiệp",
+    "type": "single",
+    "options": [
+      "quan niệm/ hành vi",
+      "hành vi/ chuẩn mực",
+      "giá trị/ chuẩn mực",
+      "quan niệm/ giá trị"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Theo quan điểm của Edgar Schein, cách bài trí, biểu tượng, khẩuhiệu, lễ hội thuộc về cấp độ___ trong văn hóa doanh nghiệp",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Các trách nhiệm xã hội của Doanh nghiệp bao gồm:",
+    "type": "single",
+    "options": [
+      "Nghĩa vụ Kinh tế, Pháp lý, Đạo đức, Nhân văn",
+      "Nghĩa vụ Lợi Nhuận, Pháp lý, Đạo đức, Nhân văn",
+      "Nghĩa vụ Lợi Nhuận, Pháp lý, Chính trị, Nhân văn",
+      "Nghĩa vụ Kinh tế, Chính trị, Đao đức, Nhân văn"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Triết lý kinh doanh 3P: People - Profit - Product có ý nghĩa là:",
+    "type": "single",
+    "options": [
+      "Bán sản phẩm mà doanh nghiệp có để thu lợi nhuận",
+      "Bán sản phẩm mà khách hàng cần",
+      "Làm chủ công nghệ, sản xuất sản phẩm dẫn dụ và định hướng khách hàng",
+      "Sản phẩm là trung tâm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Đối tượng điều chỉnhcủa đạo đức kinh doanh là",
+    "type": "single",
+    "options": [
+      "Tầng lớp doanh nhân làm nghề kinh doanh",
+      "Khách hàng của doanh nhân",
+      "Các chủ thể hoạt động kinh doanh.",
+      "Đối thủ cạnh tranh của doanh nghiệp"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 23,
+    "question": ".......... làm cho mỗi con người trong xã hội có sự giống nhau và làm cho các xã hội khác biệt nhau",
+    "type": "single",
+    "options": [
+      "Thẩm mỹ",
+      "Văn hoá",
+      "Ngôn ngữ",
+      "Giáo dục"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Nội dung của triết lý kinh doanh bao gồm",
+    "type": "single",
+    "options": [
+      "sứ mệnh",
+      "mục tiêu",
+      "hệ thống các giá trị",
+      "tất cả các đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Khả năng gây ảnh hưởng, định hướng và điều khiển người khác thực hiệntheo mục đíchcủa mình thuộc về ___ của doanh nhân",
+    "type": "single",
+    "options": [
+      "Trình độ chuyên môn",
+      "Năng lực lãnh đạo",
+      "Tố chất",
+      "Trình độ quản lý kinh doanh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Theo Edward Tylor “Văn hóa là một tổng thể phức tạp bao gồm tri thức, tín ngưỡng, nghệ thuật, ..., tập quán, và các khả năng và các thói quen khác mà con người tuân thủ với tư cách là một thành viên của xã hội”.",
+    "type": "single",
+    "options": [
+      "pháp luật",
+      "đạo đức",
+      "pháp luật, đạo đức",
+      "pháp luật, truyền thống"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Vănhóa doanh nghiệp có tác động___ đến hoạt động của tổ chức",
+    "type": "single",
+    "options": [
+      "Tích cực",
+      "Tiêu cực",
+      "Tích cực hoặc tiêu cực",
+      "Tích cực và tiêu cực"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Các cơ hội khởi nghiệp có thể đến từ",
+    "type": "single",
+    "options": [
+      "Nhu cầu của thị trường",
+      "Sự phát triển công nghệ",
+      "Các ý tưởng ngẫu hứng của người khởi nghiệp",
+      "Cả phương án A và B"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Ông Nguyễn Đức Tài, Chủ tịch HDQT Công ty cổ phần Thế giới di động đặt toàn bộ niềm tin vào các nhân viên. Ông đồng ý ký khống các hợp đồng thuê mặt bằng bán lẻ để nhân viên có thể ký hợp đồng với chủ nhà nhanh chóng và thuận lợi. Người đứng đầu các bộ phận tự phân công và chịu trách nhiệm về công việc của nhóm. Theo lý thuyết về phong cách lãnh đạo của Rensis Likert, ông Nguyễn Đức Tài có phong cách lãnh đạo",
+    "type": "single",
+    "options": [
+      "Quyết đoán áp chế",
+      "Quyết đoán nhân từ",
+      "Tham vấn",
+      "Làm việc theo nhóm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 30,
+    "question": ".........của trường Đại học Bách Khoa HN là: “Trở thành một đại họcnghiên cứu hàng đầu khu vực với nòng cốt là kỹ thuật và công nghệ, tác động quantrọng vào phát triển nền kinh tế tri thức vàgóp phần gìn giữ an ninh, hòa bìnhđất nước, tiên phong trong hệ thống giáo dụcđại học Việt Nam”.",
+    "type": "single",
+    "options": [
+      "Sứ mệnh",
+      "Tầm nhìn",
+      "Chiến lược",
+      "Mục tiêu"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Ba yếu tố trong mô hình 3 P là",
+    "type": "single",
+    "options": [
+      "Sản phẩm, Lợi nhuận, Con người",
+      "Sản phẩm, Lợi nhuận, Phân phối",
+      "Lợi nhuận, Phân phối, Con người",
+      "Lợi nhuận, Phân phối, Giá"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Phát biểu nào dưới đây không chính xác",
+    "type": "single",
+    "options": [
+      "văn hóa là mục tiêu của sự phát triển xã hội",
+      "văn hóa là linh hồn và sự điều tiết của phát triển",
+      "văn hóa là động lực của sự phát triển",
+      "văn hóa không quyết định đến việc hình thành và hoàn thiện nhân cách của con người"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Người khởi nghiệp có vai trò quyết định trong việc phát hiện và tận dụng các cơ hội, ... và mang lại những giá trị/ sáng tạo mới",
+    "type": "single",
+    "options": [
+      "hỏi ý kiến các chuyên gia",
+      "tạo lập hoạt động kinh doanh",
+      "tìm kiếm nguồn đầu tư.",
+      "xin phép các cơ quan có thẩm quyền"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Nếuvăn hóa doanh nghiệp đề cao sự hỗ trợ vàhợp tác trong quá trình làm việc, doanh nghiệp đó có mô hình văn hóa",
+    "type": "single",
+    "options": [
+      "Mô hình văn hóa quyền hạn",
+      "Mô hình văn hóa đồng đội",
+      "Mô hình văn hóa sáng tạo",
+      "Không có mô hình nào"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Nhân tố bên trong ảnh hưởng tới văn hóa doanh nghiệp.",
+    "type": "single",
+    "options": [
+      "Ngành nghề hoạt động",
+      "Thể chế xã hội",
+      "Xu hướng phát triển kinh doanh",
+      "Khách hàng và đối tác"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Các nhân tố tác động đến văn hóa doanh nhân bao gồm",
+    "type": "single",
+    "options": [
+      "Nhân tố kinh tế",
+      "Nhân tố văn hóa",
+      "Nhân tố chính trị pháp luật",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Hình thức cạnh tranh lành mạnh giữa các doanh nghiệp",
+    "type": "single",
+    "options": [
+      "Ăn cắp bí mật thương mại",
+      "Sao chép, làm nhái sản phẩm",
+      "Gièm pha hàng hóa của dối thủ cạnh tranh",
+      "Không ngừng cải tiến công nghệ, nâng cao chất lượng sản phẩm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Văn hóa có các chức năng căn bản là:",
+    "type": "single",
+    "options": [
+      "Chức năng nhận thức, chức năng giáo dục, chức năng giải trí",
+      "Chức năng thẩm mỹ, chức năng nhận thức",
+      "Chức năng nhận thức, chức năng giáo dục, chức năng thẩm mỹ, chức năng giải trí",
+      "Chức năng giáo dục, chức năng thẩm mỹ, chức năng giải trí"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Theo Edgar H. Schein, văn hóa doanh nghiệp có thể chia thành bao nhiêu cấp độ?",
+    "type": "single",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 40,
+    "question": "___ xác định mục đích của tổ chức và trả lời câu hỏi: “lý dotồn tại, hoạt động củatô chức là gì?\"",
+    "type": "single",
+    "options": [
+      "Mục tiêu",
+      "Đánh giá",
+      "Sứ mệnh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 41,
+    "question": "“Động lực chính cho phát triển bền vững là đổi mới sáng tạo dựa trên tiếp thu tinh hoa tri thức của nhân loại, kế thừa những thành quả đã đạt được và phát huy những giá trị truyền thống tốt đẹp” là nội dung của cặp giá trị cốt lõi nào của Trường Đại học Bách Khoa Hà Nội?",
+    "type": "single",
+    "options": [
+      "Chất lượng - hiệu quả",
+      "Tận tụy - cống hiến",
+      "Tài năng cá nhân - trí tuệ tập thể",
+      "Kế thừa - sáng tạo"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Nhận định “giản dị, khiêm tốn” đề cập đến ___ của doanh nhân.",
+    "type": "single",
+    "options": [
+      "Phong cách",
+      "Tố chất",
+      "Đạo đức",
+      "Năng lực"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Cốt lõi của văn hóa FPT là niềm vui và tình cảm. Nhận định này cho thấycấp độ ___ trong văn hóa doanh nghiệp của tập đoàn này",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Văn hóa kinh doanh do ___ tạo ra trong quá trình kinh doanh.",
+    "type": "single",
+    "options": [
+      "Chủ thể kinh doanh",
+      "Tổ chức sản xuất",
+      "Sản phẩm văn hóa",
+      "Hoạt động kinh doanh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 45,
+    "question": "“Ít quan tâm đến năng suất, hiệu quả mà ưu tiên cho bầu không khí của tổ chức” là nhược điểm của mô hình văn hóa doanh nghiệp nào?",
+    "type": "single",
+    "options": [
+      "Gia đình",
+      "Tháp eiffel",
+      "Tên lửa dẫn đường",
+      "Lò ấp trứng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Doanh nhân là",
+    "type": "single",
+    "options": [
+      "Người làm kinh doanh",
+      "Người tham gia quản lý doanh nghiệp",
+      "Người tham gia tổ chức, điều hành hoạt động của doanh nghiệp",
+      "3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Văn hóa kinh doanh có thể được ví như",
+    "type": "single",
+    "options": [
+      "Văn hóa của nghề kinh doanh",
+      "Văn hóa của cộng đồng kinh doanh",
+      "Văn hóa của giới doanh nhân",
+      "Tất cả phương án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 48,
+    "question": "Bà Mai Kiều Liên, tổng giám đốc của Vinamilkcó xuất thân là kỹ sư ngành chế biến sữa và đã từng làm phó giám đốc kỹ thuật Nhà máy sữa Thống Nhất, tiền thân của Vinamilk hiện nay. Điều này cho thấy bàcó ___ của một doanh nhân",
+    "type": "single",
+    "options": [
+      "Năng lực",
+      "Tố chất",
+      "Đạo đức",
+      "Phong cách"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Hoạt động tài chính kế toán đạo đức được biểu hiệnnhư thế nào?",
+    "type": "single",
+    "options": [
+      "Cho mượn danh kiểm toán viên để hành nghề.",
+      "Liêm chính, khách quan, độc lập và cẩn thận",
+      "Giảm giá dịch vụ khi công ty kiểm toán nhận một hợp đồng cung cấp dịch vụ",
+      "với mức phí thấp hơn nhiều so với mức phí của công ty kiểm toán trước đó",
+      "Điều chỉnh số liệu trong bảng cân đối kế toán"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 50,
+    "question": "..là kết quả mong muốn đạt được của một cá nhân hay tổ chức nào đó sau khi thực hiện các kế hoạch trong tương lai",
+    "type": "single",
+    "options": [
+      "Sứ mệnh",
+      "Mục tiêu",
+      "Hệ thống các giá trị",
+      "Chiến lược"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 51,
+    "question": "Theo quan điểm của Edgar Schein, những niềm tin, nhận thức, suy nghĩ, tình cảm mang tính vô thức, mặc nhiên được công nhận thuộc về cấp độ ___ trong văn hóa doanh nghiệp",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 52,
+    "question": "Phương án nào dưới đây là tiêu chuẩn đánh giá văn hóa doanh nhân",
+    "type": "single",
+    "options": [
+      "Tiêu chuẩn về sức khỏe",
+      "Tiêu chuẩn về đạo đức",
+      "Tiêu chuẩn về trình độ năng lực",
+      "Tất cả phương án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 53,
+    "question": "Tại Tập đoàn Google, toàn bộ công việc được giải quyết theo nhóm, thông tin được trao đổi nhanh chóng và chính xác để các nhóm có thể giải quyết các vấn đề hiệu quả nhất. Theo lý thuyết về phong cách lãnh đạo của Goleman, người quản lý của tập đoàn áp dụng phong cách lãnh đạo nào dưới đây",
+    "type": "single",
+    "options": [
+      "Gia trưởng",
+      "Ủy thác",
+      "Bằng hữu",
+      "Dân chủ"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 54,
+    "question": "Năng lực của doanh nhân là",
+    "type": "single",
+    "options": [
+      "Khả năng làm việc trí óc và thể lực",
+      "Trình độ chuyên môn",
+      "Khả năng lãnh đạo, kỹ năng quản lý",
+      "Tất cả phương án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 55,
+    "question": "Các thông điệp quảng cáo hạt nêm của một số hãng như “Ngon từ thịt, ngọt từ xương hoặc “100% làm từ thịt thăn và xương ống khiến bao nhiêu bà nội trợ yên tâm vì có sản phẩm thay thế bột ngọt. Tuy nhiên trong thành phần các loại hạt nêm này thịt và xương chỉ có 2% còn lại là tinh bột sắn, bột bắp, muối, đường, chất điều vị.... Như vậy các quảng cáo này đã vi phạm đạo đức về:",
+    "type": "single",
+    "options": [
+      "Quảng cáo phóng đại, thổi phồng về sản phẩm vượt quá mực hợp lý.",
+      "Quảng cáo có hình thức khó coi, phi thị hiếu.",
+      "Quảng cáo nhằm vào đối tượng nhạy cảm.",
+      "Lôi kéo, nài ép người tiêu dùng ràng buộc với sản phẩm."
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 56,
+    "question": "Hệ thống các giá trị xác định ___ của doanhnghiệp với những người sởhữu, nhà quản trị, người lao động, khách hàng và các đối tượng hữu quan khác",
+    "type": "single",
+    "options": [
+      "Hành vi",
+      "Nguyên tắc",
+      "Thái độ",
+      "Ứng xử"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 57,
+    "question": "Quỹ Bill & Melinda Gates của tỷ phú BillGates chi 50 triệu đô la Mỹ giúp chữabệnh Ebola bùng phát ở châu Phi năm 2014thể hiện ___ doanh nhân của tỷ phú",
+    "type": "single",
+    "options": [
+      "Năng lực",
+      "Tố chất",
+      "Đạo đức",
+      "Phong cách"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 58,
+    "question": "Các bộ phận cấu thành văn hóa doanh nhân gồm",
+    "type": "single",
+    "options": [
+      "Tính cách, công việc, đạo đức, phong cách của doanh nhân",
+      "Tính cách, công việc, thành tựu, hoạt động của doanh nhân",
+      "Năng lực, tố chất, đạo đức, phong cách của doanh nhân",
+      "Năng lực, tố chất, tính cách, thành tựu của doanh nhân"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 59,
+    "question": "Startup có thể hiểu là:",
+    "type": "single",
+    "options": [
+      "Một công ty nhỏ, có tuổi đời vài ba năm.",
+      "Một hình thức khởi nghiệp gắn với công nghệ, đổi mới, sáng tạo",
+      "Một tổ chức được thiết kế nhằm cung cấp sản phẩm và dịch vụ trong những điều kiện chưa chắc chắn.",
+      "Tất cả các phương án A, B, C"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 60,
+    "question": "Triết lý kinh doanh 3P: Profit - Product - People có ý nghĩa là",
+    "type": "single",
+    "options": [
+      "Bán sản phẩm mà doanh nghiệp có thể thu hồi lợi nhuận",
+      "Bán sản phẩm mà khách hành cần",
+      "Làm chủ công nghệ, sản xuất sản phẩm dẫn dụ và định hướng khách hàng",
+      "Khách hàng là trung tâm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 61,
+    "question": "Việc thương mại hóa ban đầu trong hành trình khởi nghiệp cần phải đề cập đến các yếu tố",
+    "type": "single",
+    "options": [
+      "Ai là khách hàng và thị trường mục tiêu",
+      "Thời điểm đưa sản phẩm ra thị trường",
+      "Chiến lược đưa sản phẩm ra thị trường",
+      "Tất cả các phương án A,B,C"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 62,
+    "question": "Văn hoá là tổng hoà những ___.cũng như các phương thức tạo ra chúng, kỹ năng sử dụng các giá trị đó vì sự tiến bộ của loài người và sự truyền thụ các giá trị đó tù thế hệ này sang thế hệ khác",
+    "type": "single",
+    "options": [
+      "Tôn giáo và tín ngưỡng",
+      "Giá trị và thái độ",
+      "Giá trị vật chất và tinh thần",
+      "Phong tục và tập quán"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 63,
+    "question": "Tinh thần khởi nghiệp (entrepreneurship) là sự theo đuổi các...trong điều kiện nguồn lực bị giới hạn",
+    "type": "single",
+    "options": [
+      "đam mê",
+      "cơ hôi",
+      "kế hoạch",
+      "phương án"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 64,
+    "question": "Tinh thần khởi nghiệp (entrepreneurship) là sự theo đuổi các cơ hội trong điều kiện nguồn lực",
+    "type": "single",
+    "options": [
+      "bị giới hạn",
+      "được các nhà đâu tư bỏ ra",
+      "được Nhà nước đầu tư",
+      "không bị giới hạn"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 65,
+    "question": "Sản phẩm của doanh nghiệp bị lỗi thời so với sản phẩm của đối thủ cạnh tranh là bị tác động của yếu tố môi trường",
+    "type": "single",
+    "options": [
+      "Văn hóa - xã hội",
+      "Kinh tế",
+      "Chính trị - pháp luật",
+      "Công nghệ"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 66,
+    "question": "Văn hóa doanh nghiệp theo định nghĩa của E.N. Schein.",
+    "type": "single",
+    "options": [
+      "Toàn bộ các nét đẹp kinh doanh được doanh nghiệp tạo ra, chọn lọc và lưu",
+      "truyền qua các thế hệ, được sử dụng và biểu hiện trong hoạt động kinh doanh và",
+      "trở thành bản sắc kinh doanh của DN",
+      "Các quan niệm, nghi thức tạo thành nền móng sâu xa của doanh nghiệp",
+      "Tổng thế những thủ pháp và quy tắc giải quyết các vấn đề thích ứng bên",
+      "ngoài và thống nhất bên trong các nhân viên",
+      "Cả A, B"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 67,
+    "question": "Theo lý thuyết về phong cách quản trị của Rensis Likert, người quản lý theo phong cách nào có ít niềm tin vào cấp dưới nhất và thực hiện chuyên quyền cao độ",
+    "type": "single",
+    "options": [
+      "Quyết đoán áp chế",
+      "Quyết đoán nhân từ",
+      "Tham vấn",
+      "Tham gia theo nhóm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 68,
+    "question": "Theo lý thuyết về phong cách lãnh đạo của Goleman, khi người quản lý đòi hỏi cấp dưới tuân thủ tức thì các mệnh lệnh và rất coi trọng thành tích, sáng kiến, người quản lý áp dụng phong cách lãnh đạo nào dưới đây:",
+    "type": "single",
+    "options": [
+      "Gia trưởng",
+      "Ủy thách",
+      "Bằng hữu",
+      "Dân chủ"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 69,
+    "question": "Bước cuối cùng trong hành trình khởi nghiệp là gì?",
+    "type": "single",
+    "options": [
+      "M&A",
+      "Mở rộng sản phẩm",
+      "Phát hành cổ phiếu IPO",
+      "Thương mại hoá toàn phần"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 70,
+    "question": "\"Chất lượng và sáng tạo là người bạn đồng hành, xem khách hành là trung tâm và cam kết đáp ứng mọi nhu cầu của khách hàng\" là triết lý kinh doanh của:",
+    "type": "single",
+    "options": [
+      "Vinamilk",
+      "TH true milk",
+      "Vingroup",
+      "Viettel"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 71,
+    "question": "Sự chuyển đổi chiến lược kinh doanh từ ngành nghề cốt lõi là bất độngsån sangcông nghệ cho thấy thay đổi trong cấp độ ___ của Vingroup",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 72,
+    "question": "Câu nào không phải là vai trò của đạo đức kinh doanh?",
+    "type": "single",
+    "options": [
+      "Góp phần làm tăng chất lượng hoạt động của DN",
+      "Làm cho khách hàng hài lòng",
+      "Là những hành vi và hoạt động thể hiện mong muốn đóng góp cho cộng đồng",
+      "và cho XH",
+      "Tạo ra lợi nhuận bền vững cho DN"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 73,
+    "question": "Doanhnhân Kao Siêu Lực, chủ thương hiệu ABC Bakery, đã nghĩ ra và chiasẻ công khai công thức bánh mì thanh long giúp giải cứu nông dân đang phải bánđô bán tháo thanh long vì không xuất khẩu được. Điều này thể hiệnvaitrò ___ của doanh nhân",
+    "type": "single",
+    "options": [
+      "Phát triển nguồn nhân lực",
+      "Giải quyết việc làm",
+      "Sáng tạo sản phẩm, phương thức sản xuất mới",
+      "Tham mưu cho nhà nước về đường lối phát triển kinh tế"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 74,
+    "question": "Nội dung nào sau đây không phải là nội dungcủahệ thống các giá trị trong Doanh nghiệp",
+    "type": "single",
+    "options": [
+      "Nguyên tắc của Doanh nghiệp",
+      "Những năng lực đặc biệt",
+      "Lòng trung thành và sự cam kết",
+      "Phong cách ứng xử, giao tiếp"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 75,
+    "question": "Theo quan điểm của Trompenaars, nếu một doanhnghiệp đề cao sự sáng tạo và hoàn thiệncá nhân, doanh nghiệp đó có văn hóa theomô hình",
+    "type": "single",
+    "options": [
+      "Lò ấp trứng",
+      "Tên lửa định hướng",
+      "Gia đình",
+      "Tháp Eiffel"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 76,
+    "question": "Triết lý kinh doanh 3P: Product - Profit - People có ý nghĩa là:",
+    "type": "single",
+    "options": [
+      "Bán sản phẩm mà doanh nghiệp có để thu lợi nhuận",
+      "Bán sản phẩm mà khách hàng cần",
+      "Làm chủ công nghệ, sản xuất sản phẩm dẫn dụ và định hướng khách hàng",
+      "Sản phẩm là trung tâm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 77,
+    "question": "Đặc điểm của một bản tuyên bố sứ mệnh là",
+    "type": "single",
+    "options": [
+      "Tập trung vào thị trường chứ không phải sản phẩm cụ thể",
+      "Cụ thể",
+      "Khả thi",
+      "Tất cả các đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 78,
+    "question": "...........là tập hợp các nguyên tắc, chuẩn mực có tác dụng điều chỉnh, đánh giá, hướng dẫn và kiểm soát hành vi của các chủ thể kinh doanh",
+    "type": "single",
+    "options": [
+      "Đạo đức",
+      "Đạo đức kinh doanh",
+      "Trách nhiệm XH",
+      "Trách nhiệm đạo đức"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 79,
+    "question": "Nếuvăn hóa doanh nghiệp đề cao sự sáng tạo vớicơ chế hoạt động tự do, doanh nghiệpđó có mô hình văn hóa",
+    "type": "single",
+    "options": [
+      "Mô hình văn hóa quyền hạn",
+      "Mô hình văn hóa đồng đội",
+      "Mô hình văn hóa sáng tạo",
+      "Không có mô hình nào"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 80,
+    "question": ".. là một hệ thống các giá trị, quan điểm, niềm tin, nguyêntắc, chuẩn mực, v.v. chi phối mọi hoạt động của doanh nghiệp, tạo nên bản sắc riêng.",
+    "type": "single",
+    "options": [
+      "Văn hóa",
+      "Văn hóa doanh nhân",
+      "Văn hóa kinh doanh",
+      "Văn hóa doanh nghiệp"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 81,
+    "question": "Tính sáng tạo của một dự án khởi nghiệp thường gắn với đặc điểm:",
+    "type": "single",
+    "options": [
+      "Mới",
+      "Hữu ích",
+      "Phù hợp",
+      "Tất cả đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 82,
+    "question": "Văn hoá là tổng hoà những ___.cũng như các phương thức tạo ra chúng, kỹ năng sử dụng các giá trị đó vì sự tiến bộ của loài người và sự truyền thụ các giá trị đó tù thế hệ này sang thế hệ khác",
+    "type": "single",
+    "options": [
+      "Tôn giáo và tín ngưỡng",
+      "Giá trị và thái độ",
+      "Giá trị vật chất và tinh thần",
+      "Phong tục và tập quán"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 83,
+    "question": "..... làm cho mỗi con người trong xã hội có sự giống nhau và làm cho các xã hội khác biệt nhau.",
+    "type": "single",
+    "options": [
+      "Thẩm mỹ",
+      "Văn hóa",
+      "Ngôn ngữ",
+      "Giáo dục"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 84,
+    "question": "...............trong trách nhiệm xã hội của Doanh nghiệp là những hành vi và hoạt động mà xã hội mong đợi ở Doanh nghiệp nhưng không được quy định trong hệ thống luật pháp, không được thể chế hoá thành luật. Nó chỉ những hành vi và hoạt động mà các thành viên của tổ chức, cộng đồng và xã hội mong đợi từ phía các doanh nghiệp.",
+    "type": "single",
+    "options": [
+      "Nghĩa vụ pháp lý",
+      "Nghĩa vụ đạo đức",
+      "Nghĩa vụ kinh tế",
+      "Nghĩa vụ nhân văn"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 85,
+    "question": "Các vấn đề đạo đức liên quan đến người lao động bao gồm:",
+    "type": "single",
+    "options": [
+      "Cáo giác, bí mật kinh doanh, lạm dụng tài sản công, phá hoại ngầm",
+      "Cáo giác, bí mật kinh doanh, bán phá giá, phá hoại ngầm",
+      "Phân chia thị trường, bí mật kinh doanh, lạm dụng tài sản công, phá hoại ngầm",
+      "Cáo giác, phân chia thị trường, bí mật kinh doanh, phá hoại ngầm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 86,
+    "question": "Đạo đức kinh doanh trong quản trị nguồn nhân lựckhông liên quan đếnnhững vấn đề nào?",
+    "type": "single",
+    "options": [
+      "Bắt buộc người lao động thực hiện những công việc nguy hiểm mà không cho",
+      "phép họ có cơ hội từ chối, bất chấp thể trạng, bất chấp khả năng và năng lực của họ",
+      "Không trang bị đầy đủ các trang thiết bị an toàn lao động cho người lao động,",
+      "cố tình duy trì các điều kiện nguy hiểm và không đảm bảo sức khỏe tại nơi làm",
+      "việc",
+      "Sử dụng lao động, sử dụng chất xám của các chuyên gia nhưng không đãi ngộ",
+      "xứng đáng với công sức đóng góp của họ",
+      "Lạm dụng quảng cáo có thể xếp từ nói phóng đại về sản phẩm và che dấu sự",
+      "thật tới lừa gạt hoàn toàn"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 87,
+    "question": "Trong chiến lược chi phí thấp, yếu tố nào được ưu tiên nhiều nhất",
+    "type": "single",
+    "options": [
+      "Nâng cao hiệu suất",
+      "Phát triển sản phẩm mới",
+      "Đổi mới công nghệ",
+      "Đa dạng hoá sản phẩm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 88,
+    "question": "“Trung Nguyên: Tạo dựng thương hiệu hàng đầu qua việc mang đến cho người thưởng thức cà phê nguồn cảm hứng sáng tạo và niềm tự hào trong phong cách Trung Nguyên đậm đà văn hóa Việt.” là biểu hiện cho cấp độ nào trong các cấp độ biểu hiện văn hóa doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Cấp độ 1",
+      "Cấp độ 2",
+      "Cấp độ 3",
+      "Cấp độ 4"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 89,
+    "question": "Game Axie Infinity- game NFT rất thành công mới đây có thể coi là một mô hình thành công về:",
+    "type": "single",
+    "options": [
+      "Kinh doanh nhỏ",
+      "Khởi nghiệp",
+      "Kinh doanh theo chuỗi",
+      "Startup"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 90,
+    "question": "Tim Cook, CEO của Tập đoàn Apple, nổi tiếng là người đòi hỏi nhân viên khắt khe, tái định hình cách nhân viên Apple làm việc và suy nghĩ. Nhận định này cho biết khía cạnh nào trong văn hóa doanh nhân của ông?",
+    "type": "single",
+    "options": [
+      "Năng lực",
+      "Tố chất",
+      "Phong cách",
+      "Đạo đức"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 91,
+    "question": "... ...là việc một thành viên của tổ chức công bố những thông tin làm chứng cứ về những hành động bất hợp pháp hay vô đạo đức của tổ chức.",
+    "type": "single",
+    "options": [
+      "Tiết lộ bí mật kinh doanh",
+      "Cáo giác",
+      "Phá hoại",
+      "Lạm dụng của công"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 92,
+    "question": "“Triết lý kinh doanh là những tư tưởng phản ánh thực tiễn kinh doanh qua con đường trải nghiệm, suy ngẫm và khái quát hóa của các chủ thể kinh doanh và chỉ dẫn cho hoạt động kinh doanh”. Khái niệm triết lý kinh doanh này phân loại theo:",
+    "type": "single",
+    "options": [
+      "Cách thức hình thành",
+      "Yếu tố cấu thành",
+      "Vai trò",
+      "Nội dung"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 93,
+    "question": "Hành vi hai hay nhiều công ty hoạt động trong cùng một thị trường thoả thuận về việc bán hàng hoá ở cùng một mức giá đã định được gọi là:",
+    "type": "single",
+    "options": [
+      "Bán phá giá",
+      "Cố định giá",
+      "Phân chia thị trường",
+      "Dèm pha hàng hoá của đối thủ cạnh tranh."
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 94,
+    "question": "Sứ mệnh “Vì một tương lai tốt đẹp hơn cho người Việt” của tập đoàn Vingroup thể hiện cấp độ ___ trong văn hóa doanh nghiệp này.",
+    "type": "single",
+    "options": [
+      "Hữu hình",
+      "Những giá trị được chấp nhận",
+      "Những quan niệm chung",
+      "Cả 3 đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 95,
+    "question": "Điều kiện cơ bản cho sự ra đời của triết lý kinh doanh:",
+    "type": "single",
+    "options": [
+      "Cơ chế luật pháp, thời gian hoạt động của doanh nghiệp, năng lực lãnh đạo của",
+      "doanh nhân, sự tự giác của nhân viên",
+      "Cơ chế pháp luật, thời gian hoạt động của doanh nghiệp, ủng hộ của khách",
+      "hàng, năng lực lãnh đạo",
+      "Điều kiện kinh tế, chính trị, pháp luật, thời gian hoạt động của doanh nghiệp,",
+      "năng lực lãnh đạo của doanh nhân, ủng hộ của khách hàng, sự tự giác của nhân",
+      "viên",
+      "Điều kiện văn hoá, kinh tế chính trị, xã hội, thời gian hoạt động của doanh",
+      "nghiệp, năng lực lãnh đạo của doanh nhân, sự ủng hộ của khách hàng, sự tự giác",
+      "của nhân viên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 96,
+    "question": "Trách nhiệm XH là nghĩa vụ mà một DN phải thực hiện đối với XH. Có trách nhiệm với XH là tăng đến mức tối đa các và giảm tới mức tối thiểu các......... đối với XH.",
+    "type": "single",
+    "options": [
+      "Tác động tiêu cực, hậu quả tiêu cực",
+      "Tác động tích cực, hậu quả tiêu cực",
+      "Tác động tích cực, trách nhiệm",
+      "Nghĩa vụ kinh tế, hậu quả tiêu cực"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 97,
+    "question": "Nghĩa vụ pháp lý trong trách nhiệm xã hội của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Các nghĩa vụ pháp lý trong trách nhiệm xã hội gồm điều tiết cạnh tranh, bảo vệ",
+      "người tiêu dùng, bảo vệ môi trường, an toàn và bình đẳng, khuyến khích phát hiện",
+      "và ngăn chặn hành vi sai trái",
+      "Các nghĩa vụ pháp lý trong trách nhiệm xã hội thể hiện thông qua các tiêu",
+      "chuẩn, chuẩn mực hay quan niệm, kỳ vọng của các đối tượng hữu quan",
+      "Các nghĩa vụ pháp lý trong trách nhiệm xã hội đòi hỏi doanh nghiệp những",
+      "đóng góp cho cộng đồng và XH",
+      "Các nghĩa vụ pháp lý trong trách nhiệm xã hội đòi hỏi doanh nghiệp cung cấp",
+      "sản phẩm, dịch vụ, tạo công ăn việc làm, cạnh tranh, bảo tồn và phát triển giá trị"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 98,
+    "question": "ý tưởng kinh doanh thường đến từ:",
+    "type": "single",
+    "options": [
+      "Đáp ứng nhu cầu của cá nhân người khỏi nghiệp hoặc người khác",
+      "Những sở thích, kinh nghiệm của người khởi nghiệp",
+      "Những thử thách, khó khăn mà người khởi nghiệp cần phải vượt qua",
+      "Tất cả các phương án A, B, C"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 99,
+    "question": "Theo quan điểm của Trompenaars, nếu một doanhnghiệp đề cao thứ bậc với nhiều quyềnhạn của người lãnh đạo và yếu tố cá nhân, doanh nghiệp đó có văn hóa theo mô hình",
+    "type": "single",
+    "options": [
+      "Lò ấp trứng",
+      "Tên lửa định hướng",
+      "Gia đình",
+      "Tháp Eiffel"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 100,
+    "question": "Giai đoạn văn hóa doanh nghiệp có đặc điểm người sáng lập không còn giữ vai trò thống trị hoặc chuyển giao quyền lực cho ít nhất 2 thế hệ. Doanh nghiệp có nhiều biến đổi và có thể xuất hiện những xung đột giữa phe bảo thủ và phe đổi mới.",
+    "type": "single",
+    "options": [
+      "Giai đoạn non trẻ",
+      "Giai đoạn giữa",
+      "Giai đoạn chín mồi và nguy cơ suy thoái",
+      "Giai đoạn phá sản"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  }
+]

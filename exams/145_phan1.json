@@ -1,0 +1,677 @@
+[
+  {
+    "id": 1,
+    "question": "Câu trả lời nào dưới đây phản ánh đặc điểm của triết lý kinh doanh?",
+    "type": "single",
+    "options": [
+      "Tập trung vào thị trường, khả thi, cụ thể",
+      "Tập trung vào thị trường, khả thi, có thời hạn xác định",
+      "Có thời hạn xác định, khả thi, cụ thể",
+      "Có thời hạn xác định, khả thi, thể hiện bằng con số"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Thực hiện đầy đủ mọi trách nhiệm của doanh nghiệp với nhà nước là một ví dụ của khía cạnh nào trong trách nhiệm xã hội của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Khía cạnh nhân văn",
+      "Khía cạnh pháp lý",
+      "Khía cạnh kinh tế",
+      "Khía cạnh chính trị"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Việc các hãng lớn sản xuất nước uống đóng chai công nhận sử dụng nguồn nước công cộng cho sản phẩm nước uống đóng chai tinh khiết thể hiện vi phạm đạo đức kinh doanh trong chức năng nào của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Chức năng tổ chức nhân sự",
+      "Chức năng tài chính",
+      "Chức năng sản xuất",
+      "Chức năng marketing"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Cạnh tranh công bằng với các đối thủ là một ví dụ của khía cạnh nào trong trách nhiệm xã hội của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Khía cạnh chính trị",
+      "Khía cạnh đạo đức",
+      "Khía cạnh pháp lý",
+      "Khía cạnh nhân văn"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Vi phạm đạo đức diễn ra trong chức năng nào của doanh nghiệp khi các công ty cố tình tăng chi phí kinh doanh bằng cách mua hóa đơn để giảm thuế thu nhập doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Chức năng tài chính",
+      "Chức năng marketing",
+      "Chức năng tổ chức nhân sự",
+      "Chức năng sản xuất"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Triết lý kinh doanh được thể hiện bằng hình thức nào?",
+    "type": "single",
+    "options": [
+      "Văn bản",
+      "Bài hát",
+      "Khẩu hiệu",
+      "Cả 3 câu trả lời trên đúng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 7,
+    "question": "_______ là niềm tin vào những gì tốt nhất hoặc tốt cho tổ chức và những gì nên hoặc không nên xảy ra.",
+    "type": "single",
+    "options": [
+      "Quy tắc",
+      "Mục tiêu",
+      "Hành vi",
+      "Giá trị"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Câu trả lời nào dưới đây KHÔNG thể hiện vai trò của đạo đức kinh doanh?",
+    "type": "single",
+    "options": [
+      "Cung cấp định hướng hoạt động cho doanh nghiệp",
+      "Tăng cường mức độ trung thành của nhân viên với doanh nghiệp",
+      "Củng cố niềm tin của khách hàng với doanh nghiệp",
+      "Điều chỉnh những hành vi không phù hợp của chủ thể kinh doanh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Các công ty có xu hướng trả lương cao hơn cho nhân viên nam so với nhân viên nữ làm việc ở vị trí công việc tương đương nhau thể hiện vi phạm đạo đức trong chức năng nào của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Chức năng tổ chức nhân sự",
+      "Chức năng sản xuất",
+      "Chức năng tài chính",
+      "Chức năng marketing"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Kết quả doanh nghiệp muốn đạt được sau khi thực hiện kế hoạch được gọi là",
+    "type": "single",
+    "options": [
+      "Mục tiêu",
+      "Sứ mệnh",
+      "Chương trình hành động",
+      "Chiến lược"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Hãy cho biết câu trả lời nào dưới đây thể hiện nhóm có ảnh hưởng của công ty Vinamilk?",
+    "type": "single",
+    "options": [
+      "Cộng đồng khuyến khích người dân sử dụng sữa hạt",
+      "Các siêu thị bày bán sản phẩm sữa",
+      "Các trường học mua sản phẩm sữa",
+      "Các hộ dân nuôi bò lấy sữa tươi nguyên liệu"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Đối tượng nào có ảnh hưởng lớn nhất đến triết lý kinh doanh của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Người sáng lập",
+      "Nhân viên",
+      "Đối tác",
+      "Khách hàng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Chủ thể kinh doanh KHÔNG bao gồm",
+    "type": "single",
+    "options": [
+      "Giám đốc điều hành",
+      "Nhân viên của doanh nghiệp",
+      "Khách hàng của doanh nghiệp",
+      "Hiệp hội bảo vệ quyền lợi người tiêu dùng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Chiến lược khác biệt hóa được áp dụng khi doanh nghiệp có lợi thế về _______ và cung cấp sản phẩm dịch vụ cho _______",
+    "type": "single",
+    "options": [
+      "Kiểm soát chi phí hoạt động – một phân khúc thị trường",
+      "Sự độc đáo của sản phẩm dịch vụ - một phân khúc thị trường",
+      "Sự độc đáo của sản phẩm dịch vụ - toàn bộ thị trường",
+      "Kiểm soát chi phí hoạt động – toàn bộ thị trường"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Câu trả lời nào dưới đây KHÔNG phải là ví dụ về sứ mệnh của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Chúng tôi đem lại sức khỏe và sự an tâm cho khách hàng",
+      "Giữ gìn bản sắc dân tộc qua các sản phẩm của công ty",
+      "Doanh nghiệp hàng đầu khu vực Đông Dương trong lĩnh vực bán lẻ",
+      "Chúng tôi quyết tâm tăng thị phần công ty trong năm tới lên 35%"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 16,
+    "question": "_______ là một hệ thống các giá trị, chuẩn mực, quan niệm và hành vi do chủ thể kinh doanh tạo ra trong quá trình kinh doanh, được thể hiện trong cách ứng xử của họ với xã hội, tự nhiên ở một cộng đồng hoặc một khu vực.",
+    "type": "single",
+    "options": [
+      "Văn hóa kinh doanh",
+      "Triết lý kinh doanh",
+      "Trách nhiệm xã hội",
+      "Đạo đức kinh doanh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Câu trả lời nào dưới đây KHÔNG phải thuộc về vấn đề đạo đức trong marketing?",
+    "type": "single",
+    "options": [
+      "Đe dọa, lôi kéo khách hàng",
+      "Thông đồng với đối thủ cạnh tranh",
+      "Gọi điện thoại cho khách hàng sau khi mua hàng để hỏi về chất lượng sản phẩm",
+      "Bán hàng lừa gạt"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Hãy cho biết câu trả lời nào dưới đây KHÔNG phải là một ví dụ về giá trị trong doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Tất cả nhân viên đều mong muốn được đóng góp cho doanh nghiệp và trả công xứng đáng.",
+      "Hỗ trợ đồng nghiệp",
+      "Tận tâm với khách hàng",
+      "Doanh thu của công ty năm nay sẽ tăng 15% so với năm trước"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Mô hình nào thường được sử dụng để phân tích môi trường vĩ mô của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "PESTEL",
+      "SMART",
+      "POLC",
+      "Cả 3 câu trả lời trên sai"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 20,
+    "question": "_______ là cam kết của doanh nghiệp đóng góp cho việc phát triển kinh tế bền vững, thông qua việc tuân thủ chuẩn mực về bảo vệ môi trường, bình đẳng giới, an toàn lao động, phát triển cộng đồng theo cách có lợi cho cả doanh nghiệp và sự phát triên chung của xã hội.",
+    "type": "single",
+    "options": [
+      "Trách nhiệm xã hội",
+      "Đạo đức kinh doanh",
+      "Triết lý kinh doanh",
+      "Văn hóa kinh doanh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Hãy cho biết câu trả lời nào thể hiện mục tiêu được xác định tốt?",
+    "type": "single",
+    "options": [
+      "Cố gắng hết sức để thỏa mãn nhu cầu khách hàng",
+      "Kiểm soát tốt chi phí nguyên vật liệu",
+      "Giảm tỉ lệ lãng phí nguyên liệu 7% trong năm 2022",
+      "Tăng năng suất lao động trong năm 2022"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Hãy cho biết câu trả lời nào dưới đây KHÔNG thuộc chuẩn mực của đạo đức kinh doanh?",
+    "type": "single",
+    "options": [
+      "Gắn lợi ích của doanh nghiệp với lợi ích của xã hội",
+      "Tính trung thực",
+      "Tối đa hóa lợi nhuận",
+      "Tôn trọng con người"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Chiến lược tập trung dẫn đầu chi phí được áp dụng khi doanh nghiệp có lợi thế về _______ và cung cấp sản phẩm dịch vụ cho _______",
+    "type": "single",
+    "options": [
+      "Sự độc đáo của sản phẩm dịch vụ - toàn bộ thị trường",
+      "Kiểm soát tốt chi phí hoạt động – một phân khúc thị trường",
+      "Kiểm soát tốt chi phí hoạt động – toàn bộ thị trường",
+      "Sự độc đáo của sản phẩm dịch vụ - một phân khúc thị trường"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Yếu tố nào thuộc môi trường vì mô?",
+    "type": "single",
+    "options": [
+      "Nhóm có ảnh hưởng",
+      "Các tổ chức phi chính phủ",
+      "Chính phủ",
+      "Các tổ chức kinh tế cấp khu vực"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Doanh nghiệp theo đuổi chiến lược khác biệt hóa sẽ KHÔNG",
+    "type": "single",
+    "options": [
+      "Đổi mới sản phẩm",
+      "Giảm chất lượng nguyên liệu đầu vào",
+      "Xây dựng chương trình quảng cáo độc đáo",
+      "Thuê đội ngũ thiết kế hàng đầu"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Câu trả lời nào dưới đây thể hiện nội dung của triết lý kinh doanh?",
+    "type": "single",
+    "options": [
+      "Sứ mệnh, mục tiêu, hệ thống giá trị",
+      "Mục tiêu, cơ cấu tổ chức, hệ thống giá trị",
+      "Mục tiêu, cơ cấu tổ chức, lĩnh vực kinh doanh",
+      "Sứ mệnh, mục tiêu, cơ cấu tổ chức"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 27,
+    "question": "_______ là giả định cơ bản về giá trị doanh nghiệp mang lại cho xã hội.",
+    "type": "single",
+    "options": [
+      "Chiến lược",
+      "Mục tiêu",
+      "Văn hóa doanh nghiệp",
+      "Sứ mệnh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 28,
+    "question": "_______ là tập hợp các nguyên tắc, quy tắc, chuẩn mực xã hội nhằm điều chỉnh, đánh giá hành vi của con người đối với bản thân và trong quan hệ với người khác, với xã hội.",
+    "type": "single",
+    "options": [
+      "Văn hóa kinh doanh",
+      "Triết lý kinh doanh",
+      "Đạo đức kinh doanh",
+      "Cả 3 câu trả lời trên sai"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Ví dụ nào dưới đây thể hiện mục tiêu tổng thể",
+    "type": "single",
+    "options": [
+      "Công ty đạt lợi nhuận 100 tỉ đồng",
+      "Phòng kỹ thuật hoàn thành nhận chuyển giao công nghệ từ nhà sản xuất",
+      "Tổ kỹ thuật đảm bảo tỷ lệ hoạt động của dây chuyền là 95%",
+      "Tỷ lệ đi làm đúng giờ của phòng hành chính là 98%"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Câu trả lời nào dưới đây KHÔNG phải ví dụ về vi phạm đạo đức của người lao động?",
+    "type": "single",
+    "options": [
+      "Hút thuốc tại kho chứa hàng dù nội quy không cho phép",
+      "Từ chối thực hiện công việc vì không có dụng cụ bảo hộ",
+      "Chia sẻ bí mật của công ty đang làm việc cho đối thủ cạnh tranh",
+      "Sử dụng máy in tại công ty để in tài liệu cá nhân"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Văn hóa kinh doanh quan trọng vì góp phần",
+    "type": "single",
+    "options": [
+      "Tạo ra lợi thế cạnh tranh bền vững",
+      "Đảm bảo nhân viên có hành vi phù hợp",
+      "Nâng cao năng suất lao động trong doanh nghiệp",
+      "Cả 3 câu trả lời trên đúng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Yếu tố nào KHÔNG thuộc môi trường vi mô?",
+    "type": "single",
+    "options": [
+      "Tăng trưởng dân số",
+      "Tốc độ ứng dụng khoa học kỹ thuật",
+      "Sự ổn định chính trị",
+      "Cả 3 câu trả lời trên đúng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Câu trả lời nào dưới đây thể hiện các khía cạnh của trách nhiệm xã hội",
+    "type": "single",
+    "options": [
+      "Khía cạnh pháp lý, kinh tế, văn hóa, đạo đức",
+      "Khía cạnh chính trị, văn hóa, kinh tế, đạo đức",
+      "Khía cạnh pháp lý, chính trị, đạo đức, nhân văn",
+      "Khía cạnh pháp lý, kinh tế, đạo đức, nhân văn"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Khi nào nhân viên chấp nhận và thực hiện triết lý kinh doanh của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Sự gương mẫu của đội ngũ lãnh đạo",
+      "Quan tâm đến lợi ích của đội ngũ nhân viên",
+      "Triết lý kinh doanh được thảo luận và xây dựng công khai, dân chủ",
+      "Cả 3 đáp án trên đúng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Vi phạm đạo đức diễn ra trong chức năng nào của doanh nghiệp khi các công ty sử dụng hiệu ứng hình ảnh khiến khách hàng có ấn tượng nhầm lẫn về kích thước sản phẩm?",
+    "type": "single",
+    "options": [
+      "Chức năng marketing",
+      "Chức năng tài chính",
+      "Chức năng sản xuất",
+      "Chức năng tổ chức nhân sự"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Triết lý kinh doanh được hình thành theo cách nào?",
+    "type": "single",
+    "options": [
+      "Đội ngũ quản lý cấp cao khởi xướng, toàn bộ nhân viên tham gia xây dựng",
+      "Đội ngũ quản lý tự xây dựng",
+      "Toàn bộ nhân viên tự xây dựng",
+      "Cả 3 câu trả lời trên sai"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Câu trả lời nào dưới đây KHÔNG phải là một ví dụ của trách nhiệm xã hội?",
+    "type": "single",
+    "options": [
+      "Không phân biệt đối xử giữa những người lao động trong doanh nghiệp",
+      "Bảo vệ nguồn nước sạch",
+      "Tăng cường thức của người dân về bảo vệ môi trường",
+      "Giáo dục người dân tham gia giao thông an toàn đúng luật"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 38,
+    "question": "Câu trả lời nào dưới đây KHÔNG phải là yếu tố đầu vào của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Thị trường tiêu thụ",
+      "Vốn",
+      "Thông tin",
+      "Nguyên vật liệu"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Yếu tố nào dưới đây thuộc môi trường vĩ mô?",
+    "type": "single",
+    "options": [
+      "Chính phủ của các quốc gia",
+      "Khách hàng",
+      "Nhà cung cấp",
+      "Đối thủ cạnh tranh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Mô hình 3P cho biết thứ tự ưu tiên giúp doanh nghiệp phát triển bền vững lần lượt là",
+    "type": "single",
+    "options": [
+      "Con người, sản phẩm, lợi nhuận",
+      "Lợi nhuận, con người, sản phẩm",
+      "Sản phẩm, con người, lợi nhuận",
+      "Cả 3 câu trả lời trên sai"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Hãy cho biết câu trả lời nào dưới đây thể hiện chuẩn mực của đạo đức kinh doanh?",
+    "type": "single",
+    "options": [
+      "Tôn trọng con người",
+      "Bí mật và trung thành với các nhiệm vụ đặc biệt",
+      "Gắn lợi ích của doanh nghiệp với lợi ích của khách hàng",
+      "Cả 3 câu trả lời trên đúng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 42,
+    "question": "Doanh nghiệp có đặc điểm khác biệt với các tổ chức khác là",
+    "type": "single",
+    "options": [
+      "Hoạt động vì tác động tích cực đến xã hội",
+      "Có cơ cấu tổ chức nhất định",
+      "Có nhiều người cùng làm việc với nhau",
+      "Hoạt động vì mục tiêu lợi nhuận"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 43,
+    "question": "Câu trả lời nào dưới đây KHÔNG phải ví dụ vi phạm đạo đức trong quản trị nguồn nhân lực?",
+    "type": "single",
+    "options": [
+      "Tuyển dụng nhân viên dựa trên giới tính",
+      "Tổ chức sinh hoạt tập thể cho nhân viên",
+      "Đánh giá nhân viên dựa trên mối quan hệ",
+      "Chia sẻ thông tin riêng tư của nhân viên cho mọi người trong doanh nghiệp"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Yếu tố nào dưới đây ít thay đổi nhất trong doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Chiến lược",
+      "Triết lý kinh doanh",
+      "Thị phần",
+      "Mục tiêu"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Câu trả lời nào dưới đây thể hiện nội dung của trách nhiệm xã hội?",
+    "type": "single",
+    "options": [
+      "Cam kết đóng góp phát triển xã hội",
+      "Nguyên tắc chuẩn mực xã hội",
+      "Kết quả mong muốn đạt được sau khi thực hiện kế hoạch",
+      "Tư tưởng khái quát sâu sắc"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  }
+]
