@@ -199,11 +199,12 @@ st.write("DEBUG TOTAL QUESTIONS:", len(questions))
 if not questions:
     st.stop()
 
-# ----------------- HANDLE QUESTION ORDER -----------------
 if (
-        "question_order" not in st.session_state
-        or st.session_state.get("shuffle_enabled") != shuffle_questions
+    "question_order" not in st.session_state
+    or st.session_state.get("shuffle_enabled") != shuffle_questions
+    or len(st.session_state.question_order) != len(questions)
 ):
+
     n = len(questions)
     st.session_state.question_order = list(range(n))
 
