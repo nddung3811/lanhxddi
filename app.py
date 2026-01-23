@@ -105,7 +105,11 @@ st.markdown("""
         display: grid;
         grid-template-columns: repeat(5, 1fr);
         gap: 10px;
+    
+        max-height: 70vh;   /* ← QUAN TRỌNG */
+        overflow-y: auto;   /* ← QUAN TRỌNG */
     }
+
 
     .nav-item {
         display: flex;
