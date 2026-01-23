@@ -200,6 +200,13 @@ st.markdown("""
             display: none;
         }
     }
+    /* ====== ẨN EXPANDER TRÊN DESKTOP ====== */
+@media (min-width: 769px) {
+    div[data-testid="stExpander"] {
+        display: none !important;
+    }
+}
+
 
 
 </style>
@@ -240,7 +247,6 @@ if selected_exam != st.session_state.current_exam:
     clear_answers()
 
 questions = st.session_state.get("questions")
-st.write("DEBUG TOTAL QUESTIONS:", len(questions))
 if not questions:
     st.stop()
 
@@ -294,10 +300,8 @@ def render_nav():
 
 
 # ----------------- LAYOUT CHÍNH -----------------
-st.markdown('<div class="mobile-nav">', unsafe_allow_html=True)
-with st.expander("📌 Danh sách câu hỏi", expanded=False):
+with st.expander(" Danh sách câu hỏi", expanded=False):
     st.markdown(render_nav(), unsafe_allow_html=True)
-st.markdown('</div>', unsafe_allow_html=True)
 
 
 col_main, col_side = st.columns([3, 1])
