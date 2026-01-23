@@ -2,8 +2,30 @@ import random
 import streamlit as st
 from grading import grade_exam
 from utils import load_exam_list, load_exam, clear_answers
+import streamlit.components.v1 as components
+
+
+def safe_reset_exam_state():
+    keys_to_remove = [
+        k for k in st.session_state.keys()
+        if k.startswith("q_")
+        or k in ["last_result", "question_order", "shuffle_enabled"]
+    ]
+    for k in keys_to_remove:
+        del st.session_state[k]
+# ===== RESET PHẢI Ở ĐÂY =====
+if "need_reset" not in st.session_state:
+    st.session_state.need_reset = False
+
+if st.session_state.need_reset:
+    safe_reset_exam_state()
+    st.session_state.need_reset = False
 
 st.set_page_config(page_title="Thi Trắc Nghiệm", layout="wide")
+st.markdown('<div id="top"></div>', unsafe_allow_html=True)
+
+if "exam_version" not in st.session_state:
+    st.session_state.exam_version = 0
 
 st.markdown("""
 <style>
@@ -218,7 +240,46 @@ st.markdown("""
     input[type="checkbox"] {
         accent-color: #2563eb;
     }
+    /* ===== STICKY ACTION BAR ===== */
+    .sticky-footer {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
     
+        background: white;
+        border-top: 1px solid #e5e7eb;
+        box-shadow: 0 -2px 8px rgba(0,0,0,0.06);
+    
+        padding: 12px 20px;
+        z-index: 999;
+    }
+    
+    /* Chừa chỗ cho footer */
+    .main-content-padding {
+        padding-bottom: 90px;
+    }
+    
+    /* Mobile tối ưu */
+    @media (max-width: 768px) {
+        .sticky-footer {
+            padding: 10px 14px;
+        }
+    }
+    /* ===== STREAMLIT STICKY FOOTER (ĐÚNG CÁCH) ===== */
+    div[data-testid="stVerticalBlock"]:has(> div.footer-actions) {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+    
+        background: #ffffff;
+        border-top: 1px solid #e5e7eb;
+        box-shadow: 0 -2px 8px rgba(0,0,0,0.06);
+    
+        padding: 12px 20px;
+        z-index: 999;
+    }
 
 
 </style>
@@ -248,6 +309,28 @@ with st.container():
             value=False,
             help="Bật để trộn thứ tự câu hỏi mỗi lần làm bài"
         )
+with st.sidebar:
+    components.html(
+        """
+        <div style="display:flex;flex-direction:column;gap:10px;padding:10px;">
+            <a href="#top"
+               style="padding:10px;background:#2563eb;color:white;
+                      border-radius:8px;text-decoration:none;
+                      text-align:center;font-weight:600;">
+               ⬆ Lên đầu trang
+            </a>
+
+            <a href="#bottom"
+               style="padding:10px;background:#6b7280;color:white;
+                      border-radius:8px;text-decoration:none;
+                      text-align:center;font-weight:600;">
+               ⬇ Xuống cuối trang
+            </a>
+        </div>
+        """,
+        height=140
+    )
+
 
 # Logic tải đề (Giữ nguyên)
 if "current_exam" not in st.session_state:
@@ -286,6 +369,8 @@ st.markdown("<br>", unsafe_allow_html=True)  # Khoảng cách
 
 
 # ----------------- LOGIC CHECK DONE -----------------
+
+
 def is_answered(i, q):
     if q.get("type", "single") == "single":
         return st.session_state.get(f"q_{i}") is not None
@@ -344,6 +429,7 @@ with col_side:
 
 # ================= MAIN CONTENT (CÂU HỎI) =================
 with col_main:
+    st.markdown('<div class="main-content-padding">', unsafe_allow_html=True)
     for display_idx, real_idx in enumerate(st.session_state.question_order):
         q = questions[real_idx]
 
@@ -374,7 +460,7 @@ with col_main:
             choice = st.radio(
                 "Chọn đáp án:",
                 options,
-                key=f"q_{real_idx}",
+                key=f"q_{real_idx}_v{st.session_state.exam_version}",
                 index=None,
                 label_visibility="collapsed"
             )
@@ -390,7 +476,10 @@ with col_main:
             st.markdown('<i style="color:#64748b; font-size: 15px;">(Chọn nhiều đáp án)</i>', unsafe_allow_html=True)
             selected = []
             for j, opt in enumerate(options):
-                if st.checkbox(opt, key=f"q_{real_idx}_opt_{j}"):
+                if st.checkbox(
+                        opt,
+                        key=f"q_{real_idx}_opt_{j}_v{st.session_state.exam_version}"
+                ):
                     selected.append(j)
 
             if instant_feedback and selected:
@@ -413,27 +502,28 @@ with col_main:
 
         # Đóng Card
         st.markdown('</div>', unsafe_allow_html=True)
+    st.markdown('</div>', unsafe_allow_html=True)
+    st.markdown('<div id="bottom"></div>', unsafe_allow_html=True)
 
 # ----------------- FOOTER -----------------
-st.markdown("---")
-c1, c2, c3 = st.columns([1, 2, 1])
+footer = st.container()
+with footer:
+    st.markdown('<div class="footer-actions"></div>', unsafe_allow_html=True)
 
-with c1:
-    # Nút Xóa
-    if st.button("Làm lại từ đầu", use_container_width=True):
-        for k in list(st.session_state.keys()):
-            if k.startswith("q_"):
-                del st.session_state[k]
-        st.session_state.pop("last_result", None)
-        st.rerun()
+    col1, col2 = st.columns([1, 1])
 
-with c3:
-    # Nút Nộp
-    if st.button("Nộp bài thi", type="primary", use_container_width=True):
-        total, detail = grade_exam(questions)
-        st.session_state.last_result = {
-            "total": total,
-            "detail": detail
-        }
-        st.balloons()
-        st.rerun()
+    with col1:
+        if st.button(" Làm lại từ đầu", use_container_width=True):
+            st.session_state.exam_version += 1
+            st.session_state.pop("last_result", None)
+            st.rerun()
+
+    with col2:
+        if st.button(" Nộp bài", type="primary", use_container_width=True):
+            total, detail = grade_exam(questions)
+            st.session_state.last_result = {
+                "total": total,
+                "detail": detail
+            }
+            st.balloons()
+            st.rerun()
