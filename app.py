@@ -232,37 +232,34 @@ def is_answered(i, q):
 
 
 # ----------------- LAYOUT CHÍNH -----------------
-col_main, col_side = st.columns([3, 1])
+col_main = st.container()
 
-# ================= PANEL BÊN PHẢI (NAV) =================
-with col_side:
-    nav_html = ['<div class="nav-container">']
-    nav_html.append('<div class="nav-title">Danh sách câu hỏi</div>')
-    nav_html.append('<div class="nav-grid">')
+with st.sidebar:
+    st.markdown('<div class="nav-title">Danh sách câu hỏi</div>', unsafe_allow_html=True)
 
     for display_idx, real_idx in enumerate(st.session_state.question_order):
         q = questions[real_idx]
         answered = is_answered(real_idx, q)
-        css_class = "nav-item done" if answered else "nav-item"
+        cls = "nav-item done" if answered else "nav-item"
 
-        nav_html.append(
-            f'<a href="#q{real_idx}" class="{css_class}">{display_idx + 1}</a>'
+        st.markdown(
+            f'<a href="#q{real_idx}" class="{cls}">{display_idx + 1}</a>',
+            unsafe_allow_html=True
         )
 
-    nav_html.append('</div></div>')
-    st.markdown("".join(nav_html), unsafe_allow_html=True)
-
-    # Hiển thị điểm số nhỏ gọn bên dưới panel
     if "last_result" in st.session_state:
         res = st.session_state.last_result
         st.markdown(
             f"""
-            <div style="margin-top: 20px; padding: 15px; background: white; border-radius: 12px; border: 1px solid #e2e8f0; text-align: center;">
-                <div style="color: #64748b; font-size: 14px;">KẾT QUẢ</div>
-                <div style="font-size: 28px; font-weight: 800; color: #1e3a8a;">{res['total']:.2f} / {len(questions)}</div>
+            <hr>
+            <div style="text-align:center">
+                <b>KẾT QUẢ</b><br>
+                <span style="font-size:22px">{res['total']:.2f} / {len(questions)}</span>
             </div>
-            """, unsafe_allow_html=True
+            """,
+            unsafe_allow_html=True
         )
+
 # ================= MAIN CONTENT (CÂU HỎI) =================
 with col_main:
     for display_idx, real_idx in enumerate(st.session_state.question_order):
