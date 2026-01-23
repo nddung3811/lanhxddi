@@ -1,0 +1,824 @@
+[
+  {
+    "id": 1,
+    "question": "Khái niệm “cái gì còn lại khi tất cả những thứ đã mất đi, cái đó là văn hóa” là của ai:",
+    "type": "single",
+    "options": [
+      "E. Heriot",
+      "E.Herior",
+      "E. Horiet",
+      "E. Hero"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Văn hoá là tổng hoà những ................cũng như các phương thức tạo ra chúng, kỹ năng sử dụng các giá trị đó vì sự tiến bộ của loài người và sự truyền thụ các giá trị đó tù thế hệ này sang thế hệ khác",
+    "type": "single",
+    "options": [
+      "Tôn giáo và tín ngưỡng",
+      "Giá trị và thái độ",
+      "Giá trị vật chất và tinh thần",
+      "Phong tục và tập quán"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Đâu không phải là đặc trưng của văn hóa",
+    "type": "single",
+    "options": [
+      "Tính Tập Quán",
+      "Tính Cổ Truyền",
+      "Tính Khách Quan",
+      "Tính kế thừa"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 4,
+    "question": ".............. làm cho mỗi con người trong xã hội có sự giống nhau và làm cho các xã hội khác biệt nhau.",
+    "type": "single",
+    "options": [
+      "Thẩm mỹ",
+      "Văn hoá",
+      "Ngôn ngữ",
+      "Giáo dục"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Đây là đặc trưng nào của văn hóa: “Cùng một sự việc nhưng có thể được hiểu và đánh giá khác nhau bởi những người có nền văn hóa khác nhau”",
+    "type": "single",
+    "options": [
+      "VH mang tính cộng đồng",
+      "Văn hóa có thể học hỏi",
+      "VH mang tính khách quan",
+      "VH mang tính chủ quan"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Theo Ed Taylor “Văn hóa là một tổng thể phức tạp bao gồm tri thức, tín ngưỡng, nghệ thuật, ...., tập quán và các khả năng và các thói quen khác mà con người tuân thủ với tư cách là thành viên của xã hội”.",
+    "type": "single",
+    "options": [
+      "Luật pháp",
+      "Đạo đức",
+      "Luật pháp và đạo đức",
+      "Luật pháp và luật pháp"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Văn hoá là tổng hoà những giá trị vật chất và tinh thần cũng như các phương thức tạo ra chúng, .............. sử dụng các giá trị đó vì sự tiến bộ của loài người và sự truyền thụ các giá trị đó từ thế hệ này sang thế hệ khác",
+    "type": "single",
+    "options": [
+      "Kỹ năng",
+      "Tiềm năng",
+      "Thói quen",
+      "Tập quán"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Phát biểu nào dưới đây không chính xác:",
+    "type": "single",
+    "options": [
+      "Văn hóa là mục tiêu của sự phát triển xã hội",
+      "Văn hóa là linh hồn và hệ điều tiết của phát triển",
+      "Văn hóa là động lực của sự phát triển",
+      "Văn hóa không quyết định đến việc hình thành và hoàn thiên nhân cách của con người"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Theo Edgar H.Shein, văn hoá doanh nghiệp có thể chia thành mấy cấp độ (level) khác nhau?",
+    "type": "single",
+    "options": [
+      "3 cấp độ"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Văn hóa kinh doanh do .... tạo ra trong quá trình kinh doanh.",
+    "type": "single",
+    "options": [
+      "Chủ thể kinh doanh",
+      "Tổ chức sản xuất",
+      "Sản phẩm văn hóa",
+      "Hoạt động kinh doanh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Văn hóa kinh doanh có thể được ví như:",
+    "type": "single",
+    "options": [
+      "Văn hóa của nghề kinh doanh",
+      "Văn hóa của cộng đồng kinh doanh",
+      "Văn hóa của giới doanh nhân",
+      "Tất cả phương án A B C"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Những đặc trưng tiêu biểu của văn hóa bao gồm:",
+    "type": "single",
+    "options": [
+      "Tính tập quán, tỉnh kế thừa, tỉnh công đồng, tính dân tộc",
+      "Tính khách quan, tính chủ quan",
+      "Văn hóa có thể học hỏi được, văn hóa luôn tiến hóa",
+      "Tất cả a, b, c"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Văn hóa do các yếu tố sau cấu thành:",
+    "type": "single",
+    "options": [
+      "Khía cạnh vật chất, ngôn ngữ, giáo dục, phong tục tập quán",
+      "Tôn giáo và tín ngưỡng, giá trị và thái độ, thẩm mỹ, thói quen và cách ứng xử",
+      "Cả a và b",
+      "Tất cả đều sai"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Văn hóa có các chức năng cơ bản sau:",
+    "type": "single",
+    "options": [
+      "Chức năng nhận thức, chức năng giáo dục, chức năng giải trí",
+      "Chức năng thẩm mỹ, chức năng nhận thức",
+      "Chức năng giáo dục, chức năng thẩm mỹ",
+      "Chức năng nhân thức, chức năng giáo dục, chức năng thẩm mỹ, chức năng giải trí"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Chức năng quan trọng nhất của văn hóa là",
+    "type": "single",
+    "options": [
+      "Chức năng nhận thức",
+      "Chức năng giáo dục",
+      "Chức năng thẩm mỹ",
+      "Chức năng giải trí"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Vai trò của văn hóa với sự phát triển xã hội, ngoại trừ",
+    "type": "single",
+    "options": [
+      "Văn hóa là mục tiêu của sự phát triển xã hội",
+      "Văn hóa là linh hồn và hệ điều tiết của phát triển",
+      "Văn hóa là động lực của sự phát triển",
+      "Văn hóa không quyết định đến việc hình thành và hoàn thiện nhân cách của con người"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Văn hóa kinh doanh do .... tạo ra trong quá trình kinh doanh.",
+    "type": "single",
+    "options": [
+      "Chủ thể kinh doanh",
+      "Tổ chức sản xuất",
+      "Sản phẩm văn hóa",
+      "Hoạt động kinh doanh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Văn hóa kinh doanh được cấu thành bởi các yếu tố chính, ngoại trừ",
+    "type": "single",
+    "options": [
+      "Văn hóa doanh nghiệp, văn hóa ứng xử trong hoạt động kinh doanh",
+      "Văn hóa doanh nhân, đạo đức kinh doanh",
+      "Văn hóa nghệ thuật",
+      "Triết lý kinh doanh, văn hóa doanh nhân"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Văn hóa kinh doanh chịu ảnh hưởng của các nhân tố tác động",
+    "type": "single",
+    "options": [
+      "Thể chế xã hội, Sự khác biệt và giao lưu văn hóa, toàn cầu hóa",
+      "Văn hóa xã hội, văn hóa dân tộc",
+      "Các yêu tố nội bộ doanh nghiệp, khách hàng",
+      "Tất cả a b c"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Vai trò của văn hóa kinh doanh với các chủ thể kinh doanh, ngoại trừ",
+    "type": "single",
+    "options": [
+      "Là phương thức phát triển sản xuất kinh doanh bền vững",
+      "Điều kiện để đẩy mạnh kinh doanh quốc tế",
+      "Là điều kiện ổn định chính trị của quốc gia",
+      "Là nguồn lực phát triển kinh doanh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Kinh doanh có văn hóa là hình thức kinh doanh",
+    "type": "single",
+    "options": [
+      "Chú trọng đến việc đầu tư lâu dài, giữ gìn chữ tín",
+      "Kinh doanh trốn tránh pháp luật",
+      "Kinh doanh gian dối, thất tín, gây nhiễm môi trường",
+      "Kinh doanh chụp giật, ăn xổi"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Triết lý kinh doanh là những ..........mà doanh nghiệp, doanh nhân và các chủ thể kinh doanh theo đuổi trong quá trình hoạt động của doanh nghiệp",
+    "type": "single",
+    "options": [
+      "quan niệm/ hành vi",
+      "hành vi/ chuẩn mực",
+      "giá trị/ chuẩn mực",
+      "quan niệm/ giá trị"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 23,
+    "question": "“Chất lượng và sáng tạo là người bạn đồng hành, xem khách hàng là trung tâm và cam kết đáp ứng mọi nhu cầu của khách hàng là triết lý kinh doanh của công ty nào?",
+    "type": "single",
+    "options": [
+      "Vinamilk",
+      "TH true milk",
+      "Vingroup",
+      "Viettel"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Sản phẩm của doanh nghiệp bị lỗi thời so với sản phẩm của đối thủ cạnh tranh là bị tác động bởi yếu tố môi trường",
+    "type": "single",
+    "options": [
+      "Văn hóa-Xã hội",
+      "Kinh tế",
+      "Chính trị-pháp luật",
+      "Công nghê"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 25,
+    "question": "..............của doanh nghiệp xác định thái độ của doanh nghiệp với những đối tượng hữu quan như: người sở hữu, những nhà quản trị, đội ngũ những người lao động, khách hàng và các đối tượng khác có liên quan đến hoạt động của doanh nghiệp.",
+    "type": "single",
+    "options": [
+      "Hệ thống các giá trị",
+      "Mục tiêu",
+      "Chiến lược",
+      "Sứ mệnh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 26,
+    "question": "“Động lực chính cho phát triển bền vững là đổi mới sáng tạo dựa trên tiếp thu tinh hoa tri thức của nhân loại, kế thừa những thành quả đã đạt được và phát huy những giá trị truyền thống tốt đẹp là nội dung của cặp giá trị cốt lõi nào của Trường Đại học Bách Khoa Hà Nội?",
+    "type": "single",
+    "options": [
+      "Chất lượng hiệu quả",
+      "Tận tuỵ - cống hiến",
+      "Tài năng cá nhân – trí tuệ tập thể",
+      "Kế thừa - Sáng tạo"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 27,
+    "question": "“Triết lý kinh doanh là những tư tưởng chỉ đạo, định hướng, dẫn dắt hoạt động kinh doanh. Đây là khái niệm triết lý kinh doanh theo:",
+    "type": "single",
+    "options": [
+      "Cách thức hình thành",
+      "Vai trò",
+      "Yếu tố cấu thành",
+      "Nội dung"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 28,
+    "question": ".........là phương châm hành động, là hệ giá trị và mục tiêu của Doanh nghiệp chỉ dẫn cho hoạt động kinh doanh (Theo yếu tố cấu thành).",
+    "type": "single",
+    "options": [
+      "Văn hoá",
+      "Tầm nhìn",
+      "Triết lý kinh doanh",
+      "Sứ mệnh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Nội dung của Triết lý kinh doanh bao gồm:",
+    "type": "single",
+    "options": [
+      "Sứ mệnh",
+      "Mục tiêu",
+      "Hệ thống các giá trị",
+      "Tất cả các đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 30,
+    "question": ".............. xác định mục đích của tổ chức và trả lời câu hỏi: “lý do tồn tại, hoạt động của tổ chức là gì?”",
+    "type": "single",
+    "options": [
+      "Mục tiêu",
+      "Đánh giá",
+      "Sứ mênh",
+      "Chiến lược"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 31,
+    "question": "Đặc điểm của một bản tuyên bố sứ mệnh là:",
+    "type": "single",
+    "options": [
+      "Tập trung vào thị trường chứ không phải sản phẩm cụ thể",
+      "Cụ thể",
+      "Khả thi",
+      "Tất cả các đáp án trên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 32,
+    "question": "Hệ thống các giá trị xác định ............... của doanh nghiệp với những người sở hữu, nhà quản trị, người lao động, khách hàng và các đối tượng hữu quan khác",
+    "type": "single",
+    "options": [
+      "Hành vi",
+      "Nguyên tắc",
+      "Thái độ",
+      "Ứng xử"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 33,
+    "question": "Nội dung nào sau đây không phải là nội dung của hệ thống các giá trị trong Doanh nghiêp:",
+    "type": "single",
+    "options": [
+      "Nguyên tắc của Doanh nghiệp",
+      "Lòng trung thành và sự cam kết",
+      "Những năng lực đặc biệt",
+      "Phong cách ứng xử, giao tiếp"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 34,
+    "question": "Đâu không phải là các yếu tố cơ bản khi xây dựng sứ mệnh:",
+    "type": "single",
+    "options": [
+      "Môi trường của doanh nghiệp (tổ chức)",
+      "Hệ thống các giá trị",
+      "Những năng lực đặc biệt",
+      "Lịch sử"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 35,
+    "question": "Ba yếu tố trong mô hình 3 P là:",
+    "type": "single",
+    "options": [
+      "Sản phẩm, Lợi nhuận, Phân phối",
+      "Lợi nhuận, Phân phối, Con người",
+      "Sản phẩm, Lợi nhuận, Con người",
+      "Lợi nhuận, Phân phối, Giá"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Phát biểu nào sau đây không đúng về triết lý kinh doanh của doanh nghiệp?",
+    "type": "single",
+    "options": [
+      "Triết lý kinh doanh là cốt lõi của văn hoá doanh nghiệp, tạo ra phương thức phát triển bền vững của doanh nghiệp",
+      "Triết lý doanh nghiệp là cái ổn định, rất khó thay đổi, nó phản ánh cái tinh thần – ý thức của doanh nghiệp",
+      "Triết lý kinh doanh là công cụ định hướng và cơ sở để quản lý chiến lược của doanh nghiệp",
+      "Triết lý kinh doanh là yếu tố dễ bị thay đổi khi yếu tố môi trường kinh doanh thay đổi"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Triết lý kinh doanh 3P: People - Profit - Product có ý nghĩa là:",
+    "type": "single",
+    "options": [
+      "Bán sản phẩm mà doanh nghiệp có để thu lợi nhuận",
+      "Bán sản phẩm mà khách hàng cần",
+      "Làm chủ công nghệ, sản xuất sản phẩm dẫn dụ và định hướng khách hàng",
+      "Sản phẩm là trung tâm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 38,
+    "question": "........của trường Đại học Bách Khoa HN là: “Trở thành một đại học nghiên cứu hàng đầu khu vực với nòng cốt là kỹ thuật và công nghệ, tác động quan trọng vào phát triển nền kinh tế tri thức và góp phần gìn giữ an ninh, hòa bình đất nước, tiên phong trong hệ thống giáo dục đại học Việt Nam\".",
+    "type": "single",
+    "options": [
+      "Mục tiêu",
+      "Chiến lược",
+      "Sứ mệnh",
+      "Tầm nhìn"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 39,
+    "question": "Các doanh nghiệp nhỏ mới thành lập thường sử dụng chiến lược, ngoại trừ:",
+    "type": "single",
+    "options": [
+      "Chiến lược mạng lưới",
+      "Chiến lược hớt váng",
+      "Chiến lược sản xuất quy mô lớn",
+      "Chiến lược thị trường ngách"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 40,
+    "question": "Quản lý theo mục tiêu (MBO) có nhiều đặc trưng ngoại trừ trường hợp nào sau đây?",
+    "type": "single",
+    "options": [
+      "Những tiến bộ của quá trình đạt được mục tiêu được xem xét định kỳ.",
+      "Các mục tiêu thường chung chung, mơ hồ.",
+      "Các mục tiêu về kết quả cụ thể do nhân viên và những người quản lý cùng xác định.",
+      "Phần thưởng được đưa ra dựa trên cơ sở những tiến bộ đó."
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Hệ thống các giá trị của doanh nghiệp có thể được xây dựng dựa trên:",
+    "type": "single",
+    "options": [
+      "Kế thừa những giá trị đã hình thành, phát triển các giá trị mới mà thế hệ lãnh đạo đương nhiêm mong muốn xây dưng để doanh nghiệp ứng phó với tình hình mới",
+      "Ý muốn của người lãnh đạo đương nhiệm để khẳng định dấu ấn cá nhân",
+      "Các đáp án trên đều sai",
+      "Giữ nguyên các giá trị của doanh nghiệp đã được xây dựng trong quá khứ trong mọi hoàn cảnh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 42,
+    "question": "“Thúc đẩy sự ra đời của phương tiện giao thông có năng lượng bền vững bằng cách đưa xe điện ra thị trường nhanh nhất có thể là tuyên bố sứ mệnh của công ty nào sau đây?",
+    "type": "single",
+    "options": [
+      "VinGroup",
+      "BYD",
+      "Volkswagen",
+      "Tesla"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 43,
+    "question": "“Ngân hàng số 1 tại Việt Nam, phấn đấu trở thành một trong 100 Ngân hàng lớn nhất trong khu vực Châu Á, một trong 300 tập đoàn ngân hàng tài chính lớn nhất thế giới & được quản trị theo các thông lệ quốc tế tốt nhất là......tầm nhìn của ngân hàng nào?",
+    "type": "single",
+    "options": [
+      "BIDV",
+      "MB",
+      "Techcombank",
+      "Vietcombank"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 44,
+    "question": "Phát biểu nào sau đây đúng nhất?",
+    "type": "single",
+    "options": [
+      "Nhà quản trị chỉ cần phân tích môi trường nội bộ là đủ để đưa ra các chiến lược của công ty",
+      "Phân tích môi trường bên ngoài để biết được cơ hội và thách thức đối với doanh nghiệp",
+      "Đáp án B và C đều đúng",
+      "Phân tích môi trường bên ngoài để biết được điểm mạnh điểm yếu của tổ chức"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 45,
+    "question": "Triết lý kinh doanh là những tư tưởng....... phản ánh thực tiễn kinh doanh",
+    "type": "single",
+    "options": [
+      "Hóa học",
+      "Ngôn ngữ học",
+      "Sinh học",
+      "Triết học"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 46,
+    "question": "Nội dung của bản triết lý kinh doanh của doanh nghiệp bao gồm",
+    "type": "single",
+    "options": [
+      "Sứ mệnh, mục tiêu và hệ thống các giá trị của doanh nghiệp",
+      "Hệ thống các giá trị của doanh nghiệp",
+      "Mục tiêu của doanh nghiệp",
+      "Sứ mệnh của doanh nghiệp"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      0
+    ]
+  },
+  {
+    "id": 47,
+    "question": "Sứ mệnh kinh doanh là bản tuyên bố về .... của doanh nghiệp",
+    "type": "single",
+    "options": [
+      "Cá nhân kinh doanh",
+      "Lý do tồn tại",
+      "Nhân viên",
+      "Sản phẩm"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 48,
+    "question": "Đặc điểm của một bản tuyên bố sứ mệnh, ngoại trừ",
+    "type": "single",
+    "options": [
+      "Tập trung vào thị trường",
+      "Bản tuyên bố sứ mệnh phải cụ thể",
+      "Tập trung vào sản phẩm cụ thể",
+      "Bản tuyên bố sứ mệnh có tính khả thi"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Các mục tiêu cơ bản doanh nghiệp khi xây dựng triết lý kinh doanh cần tập trung ở các vấn đề, ngoại trừ:",
+    "type": "single",
+    "options": [
+      "Vị thế trên thị trường, việc đổi mới, năng suất",
+      "Không tạo thuận lợi cho việc kiểm tra, quản trị",
+      "Khả năng sinh lời, thành tích và trách nhiệm của Ban lãnh đạo",
+      "Các nguồn tài nguyên vật chất và tài chính, trách nhiệm xã hội, thành tích và thái độ của nhân viên"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Hệ thống các giá trị của doanh nghiệp bao gồm",
+    "type": "single",
+    "options": [
+      "Hướng dẫn hành vi ứng xử mong đợi, các nguyên tắc tạo ra phong cách ứng xử, giao tiếp và hoạt động kinh doanh đặc thủ",
+      "Những nguyên tắc hoạt động của doanh nghiệp, lòng trung thành và cam kết",
+      "Cả a và b",
+      "Tất cả ba phương án đều sai"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      2
+    ]
+  },
+  {
+    "id": 51,
+    "question": "Các doanh nghiệp kinh doanh có văn hóa đều có đặc điểm chung là",
+    "type": "single",
+    "options": [
+      "Đề cao con người",
+      "Kinh doanh chính đáng, chất lượng",
+      "Đề cao tính trung thực",
+      "Tất cả a, b c"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 52,
+    "question": "Triết lý doanh nghiệp ra đời cần những điều kiện cơ bản, ngoại trừ",
+    "type": "single",
+    "options": [
+      "Cơ chế pháp luật, sự chấp nhận tự giác của nhân viên",
+      "Bản lĩnh và năng lực của người lãnh đạo doanh nghiệp",
+      "Thời gian hoạt động của doanh nghiệp và kinh nghiệm của người lãnh đạo",
+      "Sự hài lòng của khách hàng"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 53,
+    "question": "Triết lý doanh nghiệp được tạo lập bởi các cách thức cơ bản",
+    "type": "single",
+    "options": [
+      "Triết lý kinh doanh được tạo lập từ kế hoạch của Ban lãnh đạo",
+      "Cả a và d",
+      "Triết lý kinh doanh tạo lập từ ý tưởng của các nhà khoa học",
+      "Triết lý kinh doanh được hình thành dần từ kinh nghiệm kinh doanh"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  },
+  {
+    "id": 54,
+    "question": "Các nguyên tắc và chuẩn mực của đạo đức kinh doanh bao gồm:",
+    "type": "single",
+    "options": [
+      "Bí mật và trung thành với các trách nhiệm đặc biệt",
+      "Gắn lợi ích của doanh nghiệp với lợi ích của khách hàng và xã hội",
+      "Tôn trọng con người, trung thực",
+      "Tất cả a, b, c"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      3
+    ]
+  },
+  {
+    "id": 55,
+    "question": "Đối tượng chịu sự điều chỉnh của đạo đức kinh doanh",
+    "type": "single",
+    "options": [
+      "Tầng lớp công chức",
+      "Tầng lớp doanh nhân làm nghề kinh doanh và khách hàng của họ",
+      "Sinh viên",
+      "Nguyên liệu sản xuất"
+    ],
+    "explanations": [],
+    "correct_answers": [
+      1
+    ]
+  }
+]
