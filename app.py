@@ -205,8 +205,19 @@ st.markdown("""
         div[data-testid="stExpander"] {
             display: none !important;
         }
-}
-
+    }
+        :root {
+        color-scheme: light only;
+    }
+    
+    input, textarea, select, button {
+        color-scheme: light;
+    }
+    
+    input[type="radio"],
+    input[type="checkbox"] {
+        accent-color: #2563eb;
+    }
 
 
 </style>
