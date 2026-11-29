@@ -1,17 +1,17 @@
 import json
-import os
+from pathlib import Path
 import streamlit as st
 
 
-EXAM_DIR = "exams"
+EXAM_DIR = Path(__file__).resolve().parent / "exams"
 
 
 def load_exam_list():
-    return [f for f in os.listdir(EXAM_DIR) if f.endswith(".json")]
+    return sorted(path.name for path in EXAM_DIR.glob("*.json") if path.is_file())
 
 
 def load_exam(filename):
-    with open(os.path.join(EXAM_DIR, filename), "r", encoding="utf-8") as f:
+    with (EXAM_DIR / filename).open(encoding="utf-8") as f:
         return json.load(f)
 
 

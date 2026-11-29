@@ -294,6 +294,9 @@ with st.container():
 
     with col1:
         exam_files = load_exam_list()
+        if not exam_files:
+            st.warning("Chưa có bộ đề JSON trong thư mục exams.")
+            st.stop()
         # Bỏ icon trong label
         selected_exam = st.selectbox("Chọn bộ đề thi", exam_files)
 
@@ -337,7 +340,11 @@ if "current_exam" not in st.session_state:
     st.session_state.current_exam = None
 
 if selected_exam != st.session_state.current_exam:
-    st.session_state.questions = load_exam(selected_exam)
+    try:
+        st.session_state.questions = load_exam(selected_exam)
+    except (OSError, ValueError) as error:
+        st.error(f"Không thể tải bộ đề: {error}")
+        st.stop()
     st.session_state.current_exam = selected_exam
     clear_answers()
 
